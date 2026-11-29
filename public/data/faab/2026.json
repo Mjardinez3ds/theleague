@@ -4995,6 +4995,64 @@
       "dropped": [
         "Drew Lock"
       ]
+    },
+    {
+      "week": 12,
+      "date": "2026-11-29",
+      "owner": "Junior Peralta",
+      "owner_slug": "junior-peralta",
+      "team_name": "find God",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Cam Ward"
+      ],
+      "dropped": [
+        "Geno Smith"
+      ]
+    },
+    {
+      "week": 12,
+      "date": "2026-11-29",
+      "owner": "Kevin Liang",
+      "owner_slug": "kevin-liang",
+      "team_name": "CageDg00ner",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Jerry Jeudy"
+      ],
+      "dropped": []
+    },
+    {
+      "week": 12,
+      "date": "2026-11-29",
+      "owner": "Chris Peralta",
+      "owner_slug": "chris-peralta",
+      "team_name": "Dustin Davis",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Mike Washington Jr."
+      ],
+      "dropped": [
+        "Deshaun Watson"
+      ]
+    },
+    {
+      "week": 12,
+      "date": "2026-11-29",
+      "owner": "Junior Peralta",
+      "owner_slug": "junior-peralta",
+      "team_name": "find God",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Jaylen Wright"
+      ],
+      "dropped": [
+        "Cam Ward"
+      ]
     }
   ],
   "team_totals": [
@@ -5002,7 +5060,7 @@
       "owner": "Chris Peralta",
       "owner_slug": "chris-peralta",
       "team_name": "Dustin Davis",
-      "acquisitions": 46,
+      "acquisitions": 47,
       "spent": 100
     },
     {
@@ -5030,7 +5088,7 @@
       "owner": "Junior Peralta",
       "owner_slug": "junior-peralta",
       "team_name": "find God",
-      "acquisitions": 63,
+      "acquisitions": 65,
       "spent": 100
     },
     {
@@ -5079,7 +5137,7 @@
       "owner": "Kevin Liang",
       "owner_slug": "kevin-liang",
       "team_name": "CageDg00ner",
-      "acquisitions": 5,
+      "acquisitions": 6,
       "spent": 42
     }
   ]
