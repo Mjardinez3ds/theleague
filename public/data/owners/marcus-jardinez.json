@@ -1,11 +1,11 @@
 {
   "owner": "Marcus Jardinez",
   "slug": "marcus-jardinez",
-  "wins": 44,
+  "wins": 45,
   "losses": 36,
   "ties": 0,
-  "points_for": 9439.5,
-  "points_against": 9338.9,
+  "points_for": 9591.9,
+  "points_against": 9450.7,
   "titles": 1,
   "runners_up": 0,
   "thirds": 0,
@@ -69,15 +69,15 @@
     {
       "year": 2026,
       "team_name": "Pausa de Hidratacion ",
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
       "ties": 0,
-      "points_for": 1337.7,
-      "points_against": 1182.8,
+      "points_for": 1490.1,
+      "points_against": 1294.6,
       "finish": null,
       "league_size": 12
     }
   ],
-  "win_pct": 55.0,
-  "games": 80
+  "win_pct": 55.6,
+  "games": 81
 }

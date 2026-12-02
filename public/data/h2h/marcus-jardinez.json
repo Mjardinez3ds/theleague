@@ -20,6 +20,15 @@
       "pa": 930.9
     },
     {
+      "opponent": "Chris Peralta",
+      "opponent_slug": "chris-peralta",
+      "wins": 6,
+      "losses": 4,
+      "ties": 0,
+      "pf": 1302.04,
+      "pa": 1286.22
+    },
+    {
       "opponent": "Devon Malki",
       "opponent_slug": "devon-malki",
       "wins": 3,
@@ -27,15 +36,6 @@
       "ties": 0,
       "pf": 987.82,
       "pa": 1166.4
-    },
-    {
-      "opponent": "Chris Peralta",
-      "opponent_slug": "chris-peralta",
-      "wins": 5,
-      "losses": 4,
-      "ties": 0,
-      "pf": 1149.62,
-      "pa": 1174.42
     },
     {
       "opponent": "derf punk",

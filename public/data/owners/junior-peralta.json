@@ -1,11 +1,11 @@
 {
   "owner": "Junior Peralta",
   "slug": "junior-peralta",
-  "wins": 44,
+  "wins": 45,
   "losses": 36,
   "ties": 0,
-  "points_for": 9985.6,
-  "points_against": 9979.4,
+  "points_for": 10113.5,
+  "points_against": 10089.3,
   "titles": 0,
   "runners_up": 1,
   "thirds": 0,
@@ -69,15 +69,15 @@
     {
       "year": 2026,
       "team_name": "find God",
-      "wins": 5,
+      "wins": 6,
       "losses": 6,
       "ties": 0,
-      "points_for": 1311.3,
-      "points_against": 1399.8,
+      "points_for": 1439.2,
+      "points_against": 1509.7,
       "finish": null,
       "league_size": 12
     }
   ],
-  "win_pct": 55.0,
-  "games": 80
+  "win_pct": 55.6,
+  "games": 81
 }

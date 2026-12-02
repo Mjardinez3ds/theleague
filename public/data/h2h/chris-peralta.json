@@ -2,6 +2,15 @@
   "slug": "chris-peralta",
   "records": [
     {
+      "opponent": "Marcus Jardinez",
+      "opponent_slug": "marcus-jardinez",
+      "wins": 4,
+      "losses": 6,
+      "ties": 0,
+      "pf": 1286.22,
+      "pa": 1302.04
+    },
+    {
       "opponent": "Devon Malki",
       "opponent_slug": "devon-malki",
       "wins": 4,
@@ -27,15 +36,6 @@
       "ties": 0,
       "pf": 1140.08,
       "pa": 1037.2
-    },
-    {
-      "opponent": "Marcus Jardinez",
-      "opponent_slug": "marcus-jardinez",
-      "wins": 4,
-      "losses": 5,
-      "ties": 0,
-      "pf": 1174.42,
-      "pa": 1149.62
     },
     {
       "opponent": "Kevin Llerena",

@@ -11,6 +11,15 @@
       "pa": 679.52
     },
     {
+      "opponent": "Kevin Liang",
+      "opponent_slug": "kevin-liang",
+      "wins": 3,
+      "losses": 2,
+      "ties": 0,
+      "pf": 784.02,
+      "pa": 660.32
+    },
+    {
       "opponent": "derf punk",
       "opponent_slug": "derf-punk",
       "wins": 2,
@@ -18,15 +27,6 @@
       "ties": 0,
       "pf": 424.14,
       "pa": 390.28
-    },
-    {
-      "opponent": "Kevin Liang",
-      "opponent_slug": "kevin-liang",
-      "wins": 2,
-      "losses": 2,
-      "ties": 0,
-      "pf": 581.16,
-      "pa": 498.66
     },
     {
       "opponent": "Marcus Jardinez",

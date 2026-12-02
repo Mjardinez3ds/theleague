@@ -121,6 +121,17 @@
       "opponent_score": 109.5,
       "result": "W",
       "is_playoff": false
+    },
+    {
+      "week": 12,
+      "score": 111.8,
+      "team_name": "Dustin Davis",
+      "opponent": "Marcus Jardinez",
+      "opponent_slug": "marcus-jardinez",
+      "opponent_team": "Pausa de Hidratacion ",
+      "opponent_score": 152.42,
+      "result": "L",
+      "is_playoff": false
     }
   ]
 }

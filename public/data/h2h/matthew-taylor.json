@@ -2,6 +2,15 @@
   "slug": "matthew-taylor",
   "records": [
     {
+      "opponent": "Kevin Llerena",
+      "opponent_slug": "kevin-llerena",
+      "wins": 7,
+      "losses": 1,
+      "ties": 0,
+      "pf": 1028.64,
+      "pa": 930.02
+    },
+    {
       "opponent": "Junior Peralta",
       "opponent_slug": "junior-peralta",
       "wins": 3,
@@ -9,15 +18,6 @@
       "ties": 0,
       "pf": 791.34,
       "pa": 832.92
-    },
-    {
-      "opponent": "Kevin Llerena",
-      "opponent_slug": "kevin-llerena",
-      "wins": 6,
-      "losses": 1,
-      "ties": 0,
-      "pf": 917.7,
-      "pa": 830.68
     },
     {
       "opponent": "George Duran",

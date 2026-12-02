@@ -59,11 +59,11 @@
     {
       "owner": "Super Shyguy",
       "slug": "super-shyguy",
-      "wins": 24,
+      "wins": 25,
       "losses": 15,
       "ties": 0,
-      "points_for": 4907.0,
-      "points_against": 4373.0,
+      "points_for": 5109.9,
+      "points_against": 4534.7,
       "titles": 1,
       "runners_up": 0,
       "thirds": 0,
@@ -94,17 +94,17 @@
         {
           "year": 2026,
           "team_name": "Shyguy Snakes",
-          "wins": 5,
+          "wins": 6,
           "losses": 6,
           "ties": 0,
-          "points_for": 1342.7,
-          "points_against": 1335.3,
+          "points_for": 1545.6,
+          "points_against": 1497.0,
           "finish": null,
           "league_size": 12
         }
       ],
-      "win_pct": 61.5,
-      "games": 39
+      "win_pct": 62.5,
+      "games": 40
     },
     {
       "owner": "Anthony Richardson",
@@ -149,10 +149,10 @@
       "owner": "Chris Peralta",
       "slug": "chris-peralta",
       "wins": 46,
-      "losses": 34,
+      "losses": 35,
       "ties": 0,
-      "points_for": 10077.9,
-      "points_against": 9852.4,
+      "points_for": 10189.7,
+      "points_against": 10004.8,
       "titles": 0,
       "runners_up": 2,
       "thirds": 1,
@@ -217,25 +217,25 @@
           "year": 2026,
           "team_name": "Dustin Davis",
           "wins": 3,
-          "losses": 8,
+          "losses": 9,
           "ties": 0,
-          "points_for": 1281.8,
-          "points_against": 1435.7,
+          "points_for": 1393.6,
+          "points_against": 1588.2,
           "finish": null,
           "league_size": 12
         }
       ],
-      "win_pct": 57.5,
-      "games": 80
+      "win_pct": 56.8,
+      "games": 81
     },
     {
       "owner": "Marcus Jardinez",
       "slug": "marcus-jardinez",
-      "wins": 44,
+      "wins": 45,
       "losses": 36,
       "ties": 0,
-      "points_for": 9439.5,
-      "points_against": 9338.9,
+      "points_for": 9591.9,
+      "points_against": 9450.7,
       "titles": 1,
       "runners_up": 0,
       "thirds": 0,
@@ -299,26 +299,26 @@
         {
           "year": 2026,
           "team_name": "Pausa de Hidratacion ",
-          "wins": 8,
+          "wins": 9,
           "losses": 3,
           "ties": 0,
-          "points_for": 1337.7,
-          "points_against": 1182.8,
+          "points_for": 1490.1,
+          "points_against": 1294.6,
           "finish": null,
           "league_size": 12
         }
       ],
-      "win_pct": 55.0,
-      "games": 80
+      "win_pct": 55.6,
+      "games": 81
     },
     {
       "owner": "Junior Peralta",
       "slug": "junior-peralta",
-      "wins": 44,
+      "wins": 45,
       "losses": 36,
       "ties": 0,
-      "points_for": 9985.6,
-      "points_against": 9979.4,
+      "points_for": 10113.5,
+      "points_against": 10089.3,
       "titles": 0,
       "runners_up": 1,
       "thirds": 0,
@@ -382,26 +382,65 @@
         {
           "year": 2026,
           "team_name": "find God",
-          "wins": 5,
+          "wins": 6,
           "losses": 6,
           "ties": 0,
-          "points_for": 1311.3,
-          "points_against": 1399.8,
+          "points_for": 1439.2,
+          "points_against": 1509.7,
           "finish": null,
           "league_size": 12
         }
       ],
-      "win_pct": 55.0,
-      "games": 80
+      "win_pct": 55.6,
+      "games": 81
+    },
+    {
+      "owner": "Jordan van Leesten",
+      "slug": "jordan-van-leesten",
+      "wins": 14,
+      "losses": 12,
+      "ties": 0,
+      "points_for": 3391.3,
+      "points_against": 3395.3,
+      "titles": 0,
+      "runners_up": 0,
+      "thirds": 0,
+      "lasts": 0,
+      "seasons": [
+        {
+          "year": 2021,
+          "team_name": "Twin River Buffet for 2",
+          "wins": 5,
+          "losses": 9,
+          "ties": 0,
+          "points_for": 1738.1,
+          "points_against": 1891.7,
+          "finish": 9,
+          "league_size": 12
+        },
+        {
+          "year": 2026,
+          "team_name": "Maybe:",
+          "wins": 9,
+          "losses": 3,
+          "ties": 0,
+          "points_for": 1653.2,
+          "points_against": 1503.6,
+          "finish": null,
+          "league_size": 12
+        }
+      ],
+      "win_pct": 53.8,
+      "games": 26
     },
     {
       "owner": "George Duran",
       "slug": "george-duran",
       "wins": 42,
-      "losses": 38,
+      "losses": 39,
       "ties": 0,
-      "points_for": 9960.8,
-      "points_against": 9664.9,
+      "points_for": 10070.8,
+      "points_against": 9792.7,
       "titles": 1,
       "runners_up": 1,
       "thirds": 1,
@@ -466,92 +505,25 @@
           "year": 2026,
           "team_name": "NORTH KOREAN ALLY",
           "wins": 7,
-          "losses": 4,
+          "losses": 5,
           "ties": 0,
-          "points_for": 1440.7,
-          "points_against": 1233.4,
+          "points_for": 1550.6,
+          "points_against": 1361.2,
           "finish": null,
           "league_size": 12
         }
       ],
-      "win_pct": 52.5,
-      "games": 80
-    },
-    {
-      "owner": "Jordan van Leesten",
-      "slug": "jordan-van-leesten",
-      "wins": 13,
-      "losses": 12,
-      "ties": 0,
-      "points_for": 3252.7,
-      "points_against": 3299.4,
-      "titles": 0,
-      "runners_up": 0,
-      "thirds": 0,
-      "lasts": 0,
-      "seasons": [
-        {
-          "year": 2021,
-          "team_name": "Twin River Buffet for 2",
-          "wins": 5,
-          "losses": 9,
-          "ties": 0,
-          "points_for": 1738.1,
-          "points_against": 1891.7,
-          "finish": 9,
-          "league_size": 12
-        },
-        {
-          "year": 2026,
-          "team_name": "Maybe:",
-          "wins": 8,
-          "losses": 3,
-          "ties": 0,
-          "points_for": 1514.6,
-          "points_against": 1407.7,
-          "finish": null,
-          "league_size": 12
-        }
-      ],
-      "win_pct": 52.0,
-      "games": 25
-    },
-    {
-      "owner": "Abraham Pinales",
-      "slug": "abraham-pinales",
-      "wins": 7,
-      "losses": 7,
-      "ties": 0,
-      "points_for": 1583.4,
-      "points_against": 1568.5,
-      "titles": 0,
-      "runners_up": 1,
-      "thirds": 0,
-      "lasts": 0,
-      "seasons": [
-        {
-          "year": 2023,
-          "team_name": "ALVINNNN",
-          "wins": 7,
-          "losses": 7,
-          "ties": 0,
-          "points_for": 1583.4,
-          "points_against": 1568.5,
-          "finish": 2,
-          "league_size": 12
-        }
-      ],
-      "win_pct": 50.0,
-      "games": 14
+      "win_pct": 51.9,
+      "games": 81
     },
     {
       "owner": "Matthew Taylor",
       "slug": "matthew-taylor",
-      "wins": 26,
+      "wins": 27,
       "losses": 26,
       "ties": 0,
-      "points_for": 6381.6,
-      "points_against": 6212.5,
+      "points_for": 6492.5,
+      "points_against": 6311.8,
       "titles": 0,
       "runners_up": 0,
       "thirds": 0,
@@ -593,17 +565,45 @@
         {
           "year": 2026,
           "team_name": "Big Nix Energy",
-          "wins": 10,
+          "wins": 11,
           "losses": 1,
           "ties": 0,
-          "points_for": 1521.7,
-          "points_against": 1172.3,
+          "points_for": 1632.7,
+          "points_against": 1271.6,
           "finish": null,
           "league_size": 12
         }
       ],
+      "win_pct": 50.9,
+      "games": 53
+    },
+    {
+      "owner": "Abraham Pinales",
+      "slug": "abraham-pinales",
+      "wins": 7,
+      "losses": 7,
+      "ties": 0,
+      "points_for": 1583.4,
+      "points_against": 1568.5,
+      "titles": 0,
+      "runners_up": 1,
+      "thirds": 0,
+      "lasts": 0,
+      "seasons": [
+        {
+          "year": 2023,
+          "team_name": "ALVINNNN",
+          "wins": 7,
+          "losses": 7,
+          "ties": 0,
+          "points_for": 1583.4,
+          "points_against": 1568.5,
+          "finish": 2,
+          "league_size": 12
+        }
+      ],
       "win_pct": 50.0,
-      "games": 52
+      "games": 14
     },
     {
       "owner": "Faust Vinas",
@@ -637,10 +637,10 @@
       "owner": "Kevin Liang",
       "slug": "kevin-liang",
       "wins": 39,
-      "losses": 40,
+      "losses": 41,
       "ties": 1,
-      "points_for": 9616.0,
-      "points_against": 9958.2,
+      "points_for": 9777.7,
+      "points_against": 10161.1,
       "titles": 1,
       "runners_up": 0,
       "thirds": 1,
@@ -705,25 +705,25 @@
           "year": 2026,
           "team_name": "CageDg00ner",
           "wins": 5,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
-          "points_for": 1329.7,
-          "points_against": 1427.5,
+          "points_for": 1491.3,
+          "points_against": 1630.4,
           "finish": null,
           "league_size": 12
         }
       ],
-      "win_pct": 49.4,
-      "games": 80
+      "win_pct": 48.8,
+      "games": 81
     },
     {
       "owner": "Ricky Cano",
       "slug": "ricky-cano",
       "wins": 25,
-      "losses": 28,
+      "losses": 29,
       "ties": 0,
-      "points_for": 6217.6,
-      "points_against": 6263.1,
+      "points_for": 6313.4,
+      "points_against": 6401.7,
       "titles": 0,
       "runners_up": 0,
       "thirds": 1,
@@ -766,25 +766,25 @@
           "year": 2026,
           "team_name": "Its over for me \ud83c\udf74",
           "wins": 4,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
-          "points_for": 1270.4,
-          "points_against": 1397.7,
+          "points_for": 1366.3,
+          "points_against": 1536.4,
           "finish": null,
           "league_size": 12
         }
       ],
-      "win_pct": 47.2,
-      "games": 53
+      "win_pct": 46.3,
+      "games": 54
     },
     {
       "owner": "Devon Malki",
       "slug": "devon-malki",
       "wins": 36,
-      "losses": 44,
+      "losses": 45,
       "ties": 0,
-      "points_for": 10048.6,
-      "points_against": 9974.4,
+      "points_for": 10142.4,
+      "points_against": 10113.5,
       "titles": 0,
       "runners_up": 0,
       "thirds": 0,
@@ -849,25 +849,25 @@
           "year": 2026,
           "team_name": "Ringless mush",
           "wins": 2,
-          "losses": 9,
+          "losses": 10,
           "ties": 0,
-          "points_for": 1281.4,
-          "points_against": 1368.2,
+          "points_for": 1375.2,
+          "points_against": 1507.3,
           "finish": null,
           "league_size": 12
         }
       ],
-      "win_pct": 45.0,
-      "games": 80
+      "win_pct": 44.4,
+      "games": 81
     },
     {
       "owner": "Kevin Llerena",
       "slug": "kevin-llerena",
       "wins": 35,
-      "losses": 45,
+      "losses": 46,
       "ties": 0,
-      "points_for": 9559.8,
-      "points_against": 9776.2,
+      "points_for": 9659.2,
+      "points_against": 9887.1,
       "titles": 0,
       "runners_up": 0,
       "thirds": 0,
@@ -932,16 +932,16 @@
           "year": 2026,
           "team_name": "Serving Punt",
           "wins": 5,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
-          "points_for": 1334.3,
-          "points_against": 1426.8,
+          "points_for": 1433.7,
+          "points_against": 1537.7,
           "finish": null,
           "league_size": 12
         }
       ],
-      "win_pct": 43.8,
-      "games": 80
+      "win_pct": 43.2,
+      "games": 81
     },
     {
       "owner": "RJ",
@@ -974,11 +974,11 @@
     {
       "owner": "derf punk",
       "slug": "derf-punk",
-      "wins": 20,
+      "wins": 21,
       "losses": 32,
       "ties": 1,
-      "points_for": 5931.8,
-      "points_against": 6232.3,
+      "points_for": 6070.9,
+      "points_against": 6326.1,
       "titles": 1,
       "runners_up": 0,
       "thirds": 0,
@@ -1020,17 +1020,17 @@
         {
           "year": 2026,
           "team_name": "monke",
-          "wins": 4,
+          "wins": 5,
           "losses": 7,
           "ties": 0,
-          "points_for": 1252.5,
-          "points_against": 1431.6,
+          "points_for": 1391.7,
+          "points_against": 1525.4,
           "finish": null,
           "league_size": 12
         }
       ],
-      "win_pct": 38.7,
-      "games": 53
+      "win_pct": 39.8,
+      "games": 54
     },
     {
       "owner": "Jared Brum",

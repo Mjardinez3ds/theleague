@@ -1,11 +1,11 @@
 {
   "owner": "Jordan van Leesten",
   "slug": "jordan-van-leesten",
-  "wins": 13,
+  "wins": 14,
   "losses": 12,
   "ties": 0,
-  "points_for": 3252.7,
-  "points_against": 3299.4,
+  "points_for": 3391.3,
+  "points_against": 3395.3,
   "titles": 0,
   "runners_up": 0,
   "thirds": 0,
@@ -25,15 +25,15 @@
     {
       "year": 2026,
       "team_name": "Maybe:",
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
       "ties": 0,
-      "points_for": 1514.6,
-      "points_against": 1407.7,
+      "points_for": 1653.2,
+      "points_against": 1503.6,
       "finish": null,
       "league_size": 12
     }
   ],
-  "win_pct": 52.0,
-  "games": 25
+  "win_pct": 53.8,
+  "games": 26
 }

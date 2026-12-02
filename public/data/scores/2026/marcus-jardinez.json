@@ -121,6 +121,17 @@
       "opponent_score": 89.04,
       "result": "W",
       "is_playoff": false
+    },
+    {
+      "week": 12,
+      "score": 152.42,
+      "team_name": "Pausa de Hidratacion ",
+      "opponent": "Chris Peralta",
+      "opponent_slug": "chris-peralta",
+      "opponent_team": "Dustin Davis",
+      "opponent_score": 111.8,
+      "result": "W",
+      "is_playoff": false
     }
   ]
 }

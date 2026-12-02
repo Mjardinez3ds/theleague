@@ -2,6 +2,15 @@
   "slug": "jordan-van-leesten",
   "records": [
     {
+      "opponent": "Ricky Cano",
+      "opponent_slug": "ricky-cano",
+      "wins": 3,
+      "losses": 0,
+      "ties": 0,
+      "pf": 428.8,
+      "pa": 327.62
+    },
+    {
       "opponent": "Kevin Liang",
       "opponent_slug": "kevin-liang",
       "wins": 2,
@@ -18,15 +27,6 @@
       "ties": 0,
       "pf": 346.12,
       "pa": 444.82
-    },
-    {
-      "opponent": "Ricky Cano",
-      "opponent_slug": "ricky-cano",
-      "wins": 2,
-      "losses": 0,
-      "ties": 0,
-      "pf": 290.18,
-      "pa": 231.8
     },
     {
       "opponent": "Kevin Llerena",

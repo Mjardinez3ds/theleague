@@ -65,6 +65,15 @@
       "pa": 962.44
     },
     {
+      "opponent": "Super Shyguy",
+      "opponent_slug": "super-shyguy",
+      "wins": 2,
+      "losses": 3,
+      "ties": 0,
+      "pf": 660.32,
+      "pa": 784.02
+    },
+    {
       "opponent": "derf punk",
       "opponent_slug": "derf-punk",
       "wins": 2,
@@ -81,15 +90,6 @@
       "ties": 0,
       "pf": 485.5,
       "pa": 480.82
-    },
-    {
-      "opponent": "Super Shyguy",
-      "opponent_slug": "super-shyguy",
-      "wins": 2,
-      "losses": 2,
-      "ties": 0,
-      "pf": 498.66,
-      "pa": 581.16
     },
     {
       "opponent": "Matthew Taylor",

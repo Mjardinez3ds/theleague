@@ -121,6 +121,17 @@
       "opponent_score": 121.52,
       "result": "L",
       "is_playoff": false
+    },
+    {
+      "week": 12,
+      "score": 110.94,
+      "team_name": "Big Nix Energy",
+      "opponent": "Kevin Llerena",
+      "opponent_slug": "kevin-llerena",
+      "opponent_team": "Serving Punt",
+      "opponent_score": 99.34,
+      "result": "W",
+      "is_playoff": false
     }
   ]
 }

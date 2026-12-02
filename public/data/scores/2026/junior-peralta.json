@@ -121,6 +121,17 @@
       "opponent_score": 150.26,
       "result": "L",
       "is_playoff": false
+    },
+    {
+      "week": 12,
+      "score": 127.84,
+      "team_name": "find God",
+      "opponent": "George Duran",
+      "opponent_slug": "george-duran",
+      "opponent_team": "NORTH KOREAN ALLY",
+      "opponent_score": 109.92,
+      "result": "W",
+      "is_playoff": false
     }
   ]
 }

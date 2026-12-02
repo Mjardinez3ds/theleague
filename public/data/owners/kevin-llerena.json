@@ -2,10 +2,10 @@
   "owner": "Kevin Llerena",
   "slug": "kevin-llerena",
   "wins": 35,
-  "losses": 45,
+  "losses": 46,
   "ties": 0,
-  "points_for": 9559.8,
-  "points_against": 9776.2,
+  "points_for": 9659.2,
+  "points_against": 9887.1,
   "titles": 0,
   "runners_up": 0,
   "thirds": 0,
@@ -70,14 +70,14 @@
       "year": 2026,
       "team_name": "Serving Punt",
       "wins": 5,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "points_for": 1334.3,
-      "points_against": 1426.8,
+      "points_for": 1433.7,
+      "points_against": 1537.7,
       "finish": null,
       "league_size": 12
     }
   ],
-  "win_pct": 43.8,
-  "games": 80
+  "win_pct": 43.2,
+  "games": 81
 }

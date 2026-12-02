@@ -101,6 +101,15 @@
       "pa": 356.04
     },
     {
+      "opponent": "Jordan van Leesten",
+      "opponent_slug": "jordan-van-leesten",
+      "wins": 0,
+      "losses": 3,
+      "ties": 0,
+      "pf": 327.62,
+      "pa": 428.8
+    },
+    {
       "opponent": "Anthony Richardson",
       "opponent_slug": "anthony-richardson",
       "wins": 2,
@@ -126,15 +135,6 @@
       "ties": 0,
       "pf": 215.86,
       "pa": 224.5
-    },
-    {
-      "opponent": "Jordan van Leesten",
-      "opponent_slug": "jordan-van-leesten",
-      "wins": 0,
-      "losses": 2,
-      "ties": 0,
-      "pf": 231.8,
-      "pa": 290.18
     },
     {
       "opponent": "RJ",

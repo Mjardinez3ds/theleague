@@ -121,6 +121,17 @@
       "opponent_score": 124.96,
       "result": "L",
       "is_playoff": false
+    },
+    {
+      "week": 12,
+      "score": 161.66,
+      "team_name": "CageDg00ner",
+      "opponent": "Super Shyguy",
+      "opponent_slug": "super-shyguy",
+      "opponent_team": "Shyguy Snakes",
+      "opponent_score": 202.86,
+      "result": "L",
+      "is_playoff": false
     }
   ]
 }

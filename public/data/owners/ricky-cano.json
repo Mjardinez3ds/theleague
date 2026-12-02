@@ -2,10 +2,10 @@
   "owner": "Ricky Cano",
   "slug": "ricky-cano",
   "wins": 25,
-  "losses": 28,
+  "losses": 29,
   "ties": 0,
-  "points_for": 6217.6,
-  "points_against": 6263.1,
+  "points_for": 6313.4,
+  "points_against": 6401.7,
   "titles": 0,
   "runners_up": 0,
   "thirds": 1,
@@ -48,14 +48,14 @@
       "year": 2026,
       "team_name": "Its over for me \ud83c\udf74",
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "points_for": 1270.4,
-      "points_against": 1397.7,
+      "points_for": 1366.3,
+      "points_against": 1536.4,
       "finish": null,
       "league_size": 12
     }
   ],
-  "win_pct": 47.2,
-  "games": 53
+  "win_pct": 46.3,
+  "games": 54
 }
