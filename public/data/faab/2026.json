@@ -5053,6 +5053,253 @@
       "dropped": [
         "Cam Ward"
       ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-02",
+      "owner": "Super Shyguy",
+      "owner_slug": "super-shyguy",
+      "team_name": "Shyguy Snakes",
+      "type": "WAIVER",
+      "bid": 1,
+      "added": [
+        "Joe Milton III"
+      ],
+      "dropped": [
+        "Mac Jones"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-02",
+      "owner": "Ricky Cano",
+      "owner_slug": "ricky-cano",
+      "team_name": "Its over for me \ud83c\udf74",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Darren Waller"
+      ],
+      "dropped": []
+    },
+    {
+      "week": 13,
+      "date": "2026-12-02",
+      "owner": "George Duran",
+      "owner_slug": "george-duran",
+      "team_name": "NORTH KOREAN ALLY",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Tyrone Tracy Jr."
+      ],
+      "dropped": [
+        "Harrison Wallace III"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-02",
+      "owner": "Marcus Jardinez",
+      "owner_slug": "marcus-jardinez",
+      "team_name": "Pausa de Hidratacion ",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Sean Tucker"
+      ],
+      "dropped": [
+        "Kenny Gainwell"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-02",
+      "owner": "Junior Peralta",
+      "owner_slug": "junior-peralta",
+      "team_name": "find God",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Tank Bigsby"
+      ],
+      "dropped": [
+        "Ty Johnson"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-02",
+      "owner": "Jordan van Leesten",
+      "owner_slug": "jordan-van-leesten",
+      "team_name": "Maybe:",
+      "type": "WAIVER",
+      "bid": 1,
+      "added": [
+        "Chris Boswell"
+      ],
+      "dropped": [
+        "Jason Sanders"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-02",
+      "owner": "Super Shyguy",
+      "owner_slug": "super-shyguy",
+      "team_name": "Shyguy Snakes",
+      "type": "WAIVER",
+      "bid": 1,
+      "added": [
+        "Cam Ward"
+      ],
+      "dropped": []
+    },
+    {
+      "week": 13,
+      "date": "2026-12-02",
+      "owner": "Super Shyguy",
+      "owner_slug": "super-shyguy",
+      "team_name": "Shyguy Snakes",
+      "type": "WAIVER",
+      "bid": 0,
+      "added": [
+        "Cooper Kupp"
+      ],
+      "dropped": []
+    },
+    {
+      "week": 13,
+      "date": "2026-12-02",
+      "owner": "Ricky Cano",
+      "owner_slug": "ricky-cano",
+      "team_name": "Its over for me \ud83c\udf74",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Cade Otton"
+      ],
+      "dropped": [
+        "Darren Waller"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-02",
+      "owner": "derf punk",
+      "owner_slug": "derf-punk",
+      "team_name": "monke",
+      "type": "WAIVER",
+      "bid": 3,
+      "added": [
+        "Sam Roush"
+      ],
+      "dropped": [
+        "Hunter Henry"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-02",
+      "owner": "Kevin Llerena",
+      "owner_slug": "kevin-llerena",
+      "team_name": "Serving Punt",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Drew Stevens"
+      ],
+      "dropped": [
+        "Jack Bech"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-02",
+      "owner": "George Duran",
+      "owner_slug": "george-duran",
+      "team_name": "NORTH KOREAN ALLY",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Marvin Harrison Jr."
+      ],
+      "dropped": [
+        "Ted Hurst III"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-02",
+      "owner": "Junior Peralta",
+      "owner_slug": "junior-peralta",
+      "team_name": "find God",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Ty Johnson"
+      ],
+      "dropped": []
+    },
+    {
+      "week": 13,
+      "date": "2026-12-02",
+      "owner": "Kevin Llerena",
+      "owner_slug": "kevin-llerena",
+      "team_name": "Serving Punt",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "AJ Barner"
+      ],
+      "dropped": [
+        "Mike Gesicki"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-02",
+      "owner": "Junior Peralta",
+      "owner_slug": "junior-peralta",
+      "team_name": "find God",
+      "type": "WAIVER",
+      "bid": 0,
+      "added": [
+        "Will Shipley"
+      ],
+      "dropped": [
+        "Jaylen Wright"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-03",
+      "owner": "Junior Peralta",
+      "owner_slug": "junior-peralta",
+      "team_name": "find God",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Andrei Iosivas"
+      ],
+      "dropped": [
+        "Will Shipley"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-03",
+      "owner": "Junior Peralta",
+      "owner_slug": "junior-peralta",
+      "team_name": "find God",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Kaytron Allen"
+      ],
+      "dropped": [
+        "Tank Bigsby"
+      ]
     }
   ],
   "team_totals": [
@@ -5067,57 +5314,57 @@
       "owner": "Kevin Llerena",
       "owner_slug": "kevin-llerena",
       "team_name": "Serving Punt",
-      "acquisitions": 30,
+      "acquisitions": 32,
       "spent": 100
     },
     {
       "owner": "Marcus Jardinez",
       "owner_slug": "marcus-jardinez",
       "team_name": "Pausa de Hidratacion ",
-      "acquisitions": 39,
-      "spent": 100
-    },
-    {
-      "owner": "George Duran",
-      "owner_slug": "george-duran",
-      "team_name": "NORTH KOREAN ALLY",
-      "acquisitions": 47,
-      "spent": 100
-    },
-    {
-      "owner": "Junior Peralta",
-      "owner_slug": "junior-peralta",
-      "team_name": "find God",
-      "acquisitions": 65,
+      "acquisitions": 40,
       "spent": 100
     },
     {
       "owner": "Super Shyguy",
       "owner_slug": "super-shyguy",
       "team_name": "Shyguy Snakes",
-      "acquisitions": 28,
-      "spent": 98
+      "acquisitions": 31,
+      "spent": 100
+    },
+    {
+      "owner": "George Duran",
+      "owner_slug": "george-duran",
+      "team_name": "NORTH KOREAN ALLY",
+      "acquisitions": 49,
+      "spent": 100
+    },
+    {
+      "owner": "Junior Peralta",
+      "owner_slug": "junior-peralta",
+      "team_name": "find God",
+      "acquisitions": 70,
+      "spent": 100
     },
     {
       "owner": "Jordan van Leesten",
       "owner_slug": "jordan-van-leesten",
       "team_name": "Maybe:",
-      "acquisitions": 9,
-      "spent": 92
+      "acquisitions": 10,
+      "spent": 93
     },
     {
       "owner": "Ricky Cano",
       "owner_slug": "ricky-cano",
       "team_name": "Its over for me \ud83c\udf74",
-      "acquisitions": 16,
+      "acquisitions": 18,
       "spent": 92
     },
     {
       "owner": "derf punk",
       "owner_slug": "derf-punk",
       "team_name": "monke",
-      "acquisitions": 24,
-      "spent": 84
+      "acquisitions": 25,
+      "spent": 87
     },
     {
       "owner": "Matthew Taylor",
