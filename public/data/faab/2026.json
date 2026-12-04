@@ -5072,6 +5072,107 @@
     {
       "week": 13,
       "date": "2026-12-02",
+      "owner": "Super Shyguy",
+      "owner_slug": "super-shyguy",
+      "team_name": "Shyguy Snakes",
+      "type": "WAIVER",
+      "bid": 1,
+      "added": [
+        "Cam Ward"
+      ],
+      "dropped": []
+    },
+    {
+      "week": 13,
+      "date": "2026-12-02",
+      "owner": "Super Shyguy",
+      "owner_slug": "super-shyguy",
+      "team_name": "Shyguy Snakes",
+      "type": "WAIVER",
+      "bid": 0,
+      "added": [
+        "Cooper Kupp"
+      ],
+      "dropped": []
+    },
+    {
+      "week": 13,
+      "date": "2026-12-02",
+      "owner": "derf punk",
+      "owner_slug": "derf-punk",
+      "team_name": "monke",
+      "type": "WAIVER",
+      "bid": 3,
+      "added": [
+        "Sam Roush"
+      ],
+      "dropped": [
+        "Hunter Henry"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-02",
+      "owner": "Kevin Llerena",
+      "owner_slug": "kevin-llerena",
+      "team_name": "Serving Punt",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Drew Stevens"
+      ],
+      "dropped": [
+        "Jack Bech"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-02",
+      "owner": "George Duran",
+      "owner_slug": "george-duran",
+      "team_name": "NORTH KOREAN ALLY",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Marvin Harrison Jr."
+      ],
+      "dropped": [
+        "Ted Hurst III"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-02",
+      "owner": "Kevin Llerena",
+      "owner_slug": "kevin-llerena",
+      "team_name": "Serving Punt",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "AJ Barner"
+      ],
+      "dropped": [
+        "Mike Gesicki"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-02",
+      "owner": "Junior Peralta",
+      "owner_slug": "junior-peralta",
+      "team_name": "find God",
+      "type": "WAIVER",
+      "bid": 0,
+      "added": [
+        "Will Shipley"
+      ],
+      "dropped": [
+        "Jaylen Wright"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-02",
       "owner": "Ricky Cano",
       "owner_slug": "ricky-cano",
       "team_name": "Its over for me \ud83c\udf74",
@@ -5145,32 +5246,6 @@
     {
       "week": 13,
       "date": "2026-12-02",
-      "owner": "Super Shyguy",
-      "owner_slug": "super-shyguy",
-      "team_name": "Shyguy Snakes",
-      "type": "WAIVER",
-      "bid": 1,
-      "added": [
-        "Cam Ward"
-      ],
-      "dropped": []
-    },
-    {
-      "week": 13,
-      "date": "2026-12-02",
-      "owner": "Super Shyguy",
-      "owner_slug": "super-shyguy",
-      "team_name": "Shyguy Snakes",
-      "type": "WAIVER",
-      "bid": 0,
-      "added": [
-        "Cooper Kupp"
-      ],
-      "dropped": []
-    },
-    {
-      "week": 13,
-      "date": "2026-12-02",
       "owner": "Ricky Cano",
       "owner_slug": "ricky-cano",
       "team_name": "Its over for me \ud83c\udf74",
@@ -5186,51 +5261,6 @@
     {
       "week": 13,
       "date": "2026-12-02",
-      "owner": "derf punk",
-      "owner_slug": "derf-punk",
-      "team_name": "monke",
-      "type": "WAIVER",
-      "bid": 3,
-      "added": [
-        "Sam Roush"
-      ],
-      "dropped": [
-        "Hunter Henry"
-      ]
-    },
-    {
-      "week": 13,
-      "date": "2026-12-02",
-      "owner": "Kevin Llerena",
-      "owner_slug": "kevin-llerena",
-      "team_name": "Serving Punt",
-      "type": "FREEAGENT",
-      "bid": 0,
-      "added": [
-        "Drew Stevens"
-      ],
-      "dropped": [
-        "Jack Bech"
-      ]
-    },
-    {
-      "week": 13,
-      "date": "2026-12-02",
-      "owner": "George Duran",
-      "owner_slug": "george-duran",
-      "team_name": "NORTH KOREAN ALLY",
-      "type": "FREEAGENT",
-      "bid": 0,
-      "added": [
-        "Marvin Harrison Jr."
-      ],
-      "dropped": [
-        "Ted Hurst III"
-      ]
-    },
-    {
-      "week": 13,
-      "date": "2026-12-02",
       "owner": "Junior Peralta",
       "owner_slug": "junior-peralta",
       "team_name": "find God",
@@ -5240,36 +5270,6 @@
         "Ty Johnson"
       ],
       "dropped": []
-    },
-    {
-      "week": 13,
-      "date": "2026-12-02",
-      "owner": "Kevin Llerena",
-      "owner_slug": "kevin-llerena",
-      "team_name": "Serving Punt",
-      "type": "FREEAGENT",
-      "bid": 0,
-      "added": [
-        "AJ Barner"
-      ],
-      "dropped": [
-        "Mike Gesicki"
-      ]
-    },
-    {
-      "week": 13,
-      "date": "2026-12-02",
-      "owner": "Junior Peralta",
-      "owner_slug": "junior-peralta",
-      "team_name": "find God",
-      "type": "WAIVER",
-      "bid": 0,
-      "added": [
-        "Will Shipley"
-      ],
-      "dropped": [
-        "Jaylen Wright"
-      ]
     },
     {
       "week": 13,
@@ -5289,6 +5289,21 @@
     {
       "week": 13,
       "date": "2026-12-03",
+      "owner": "Chris Peralta",
+      "owner_slug": "chris-peralta",
+      "team_name": "Dustin Davis",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Spencer Shrader"
+      ],
+      "dropped": [
+        "Mike Washington Jr."
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-03",
       "owner": "Junior Peralta",
       "owner_slug": "junior-peralta",
       "team_name": "find God",
@@ -5300,6 +5315,62 @@
       "dropped": [
         "Tank Bigsby"
       ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-03",
+      "owner": "Devon Malki",
+      "owner_slug": "devon-malki",
+      "team_name": "Ringless mush",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Evan McPherson"
+      ],
+      "dropped": [
+        "Gunnar Helm"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-03",
+      "owner": "Chris Peralta",
+      "owner_slug": "chris-peralta",
+      "team_name": "Dustin Davis",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Ray Davis"
+      ],
+      "dropped": [
+        "Spencer Shrader"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-04",
+      "owner": "George Duran",
+      "owner_slug": "george-duran",
+      "team_name": "NORTH KOREAN ALLY",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "TreVeyon Henderson"
+      ],
+      "dropped": []
+    },
+    {
+      "week": 13,
+      "date": "2026-12-04",
+      "owner": "Chris Peralta",
+      "owner_slug": "chris-peralta",
+      "team_name": "Dustin Davis",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Mack Hollins"
+      ],
+      "dropped": []
     }
   ],
   "team_totals": [
@@ -5307,7 +5378,7 @@
       "owner": "Chris Peralta",
       "owner_slug": "chris-peralta",
       "team_name": "Dustin Davis",
-      "acquisitions": 47,
+      "acquisitions": 50,
       "spent": 100
     },
     {
@@ -5335,7 +5406,7 @@
       "owner": "George Duran",
       "owner_slug": "george-duran",
       "team_name": "NORTH KOREAN ALLY",
-      "acquisitions": 49,
+      "acquisitions": 50,
       "spent": 100
     },
     {
@@ -5377,7 +5448,7 @@
       "owner": "Devon Malki",
       "owner_slug": "devon-malki",
       "team_name": "Ringless mush",
-      "acquisitions": 15,
+      "acquisitions": 16,
       "spent": 58
     },
     {
