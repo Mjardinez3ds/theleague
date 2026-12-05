@@ -19,7 +19,7 @@
       "date": "2026-09-01",
       "owner": "Jordan van Leesten",
       "owner_slug": "jordan-van-leesten",
-      "team_name": "Maybe:",
+      "team_name": "Maybe: SUV Hong",
       "type": "FREEAGENT",
       "bid": 0,
       "added": [
@@ -75,7 +75,7 @@
       "date": "2026-09-03",
       "owner": "Jordan van Leesten",
       "owner_slug": "jordan-van-leesten",
-      "team_name": "Maybe:",
+      "team_name": "Maybe: SUV Hong",
       "type": "FREEAGENT",
       "bid": 0,
       "added": [
@@ -262,7 +262,7 @@
       "date": "2026-09-11",
       "owner": "Jordan van Leesten",
       "owner_slug": "jordan-van-leesten",
-      "team_name": "Maybe:",
+      "team_name": "Maybe: SUV Hong",
       "type": "FREEAGENT",
       "bid": 0,
       "added": [
@@ -621,7 +621,7 @@
       "date": "2026-09-23",
       "owner": "Jordan van Leesten",
       "owner_slug": "jordan-van-leesten",
-      "team_name": "Maybe:",
+      "team_name": "Maybe: SUV Hong",
       "type": "WAIVER",
       "bid": 27,
       "added": [
@@ -1790,7 +1790,7 @@
       "date": "2026-10-07",
       "owner": "Jordan van Leesten",
       "owner_slug": "jordan-van-leesten",
-      "team_name": "Maybe:",
+      "team_name": "Maybe: SUV Hong",
       "type": "WAIVER",
       "bid": 9,
       "added": [
@@ -2078,7 +2078,7 @@
       "date": "2026-10-14",
       "owner": "Jordan van Leesten",
       "owner_slug": "jordan-van-leesten",
-      "team_name": "Maybe:",
+      "team_name": "Maybe: SUV Hong",
       "type": "WAIVER",
       "bid": 43,
       "added": [
@@ -2957,7 +2957,7 @@
       "date": "2026-10-25",
       "owner": "Jordan van Leesten",
       "owner_slug": "jordan-van-leesten",
-      "team_name": "Maybe:",
+      "team_name": "Maybe: SUV Hong",
       "type": "FREEAGENT",
       "bid": 0,
       "added": [
@@ -4013,7 +4013,7 @@
       "date": "2026-11-11",
       "owner": "Jordan van Leesten",
       "owner_slug": "jordan-van-leesten",
-      "team_name": "Maybe:",
+      "team_name": "Maybe: SUV Hong",
       "type": "WAIVER",
       "bid": 1,
       "added": [
@@ -4093,7 +4093,7 @@
       "date": "2026-11-12",
       "owner": "Jordan van Leesten",
       "owner_slug": "jordan-van-leesten",
-      "team_name": "Maybe:",
+      "team_name": "Maybe: SUV Hong",
       "type": "FREEAGENT",
       "bid": 0,
       "added": [
@@ -4248,7 +4248,7 @@
       "date": "2026-11-15",
       "owner": "Jordan van Leesten",
       "owner_slug": "jordan-van-leesten",
-      "team_name": "Maybe:",
+      "team_name": "Maybe: SUV Hong",
       "type": "WAIVER",
       "bid": 11,
       "added": [
@@ -4756,7 +4756,7 @@
       "date": "2026-11-25",
       "owner": "Jordan van Leesten",
       "owner_slug": "jordan-van-leesten",
-      "team_name": "Maybe:",
+      "team_name": "Maybe: SUV Hong",
       "type": "WAIVER",
       "bid": 1,
       "added": [
@@ -5233,7 +5233,7 @@
       "date": "2026-12-02",
       "owner": "Jordan van Leesten",
       "owner_slug": "jordan-van-leesten",
-      "team_name": "Maybe:",
+      "team_name": "Maybe: SUV Hong",
       "type": "WAIVER",
       "bid": 1,
       "added": [
@@ -5368,9 +5368,95 @@
       "type": "FREEAGENT",
       "bid": 0,
       "added": [
+        "Anthony Richardson Sr."
+      ],
+      "dropped": []
+    },
+    {
+      "week": 13,
+      "date": "2026-12-04",
+      "owner": "George Duran",
+      "owner_slug": "george-duran",
+      "team_name": "NORTH KOREAN ALLY",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Rashid Shaheed"
+      ],
+      "dropped": [
+        "TreVeyon Henderson"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-04",
+      "owner": "Chris Peralta",
+      "owner_slug": "chris-peralta",
+      "team_name": "Dustin Davis",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
         "Mack Hollins"
       ],
       "dropped": []
+    },
+    {
+      "week": 13,
+      "date": "2026-12-05",
+      "owner": "Marcus Jardinez",
+      "owner_slug": "marcus-jardinez",
+      "team_name": "Pausa de Hidratacion ",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Mac Jones"
+      ],
+      "dropped": [
+        "J.J. McCarthy"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-05",
+      "owner": "Junior Peralta",
+      "owner_slug": "junior-peralta",
+      "team_name": "find God",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Hunter Henry"
+      ],
+      "dropped": []
+    },
+    {
+      "week": 13,
+      "date": "2026-12-05",
+      "owner": "derf punk",
+      "owner_slug": "derf-punk",
+      "team_name": "monke",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Ameer Abdullah"
+      ],
+      "dropped": [
+        "Brian Thomas Jr."
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-05",
+      "owner": "Junior Peralta",
+      "owner_slug": "junior-peralta",
+      "team_name": "find God",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Will Shipley"
+      ],
+      "dropped": [
+        "Kaytron Allen"
+      ]
     }
   ],
   "team_totals": [
@@ -5378,7 +5464,7 @@
       "owner": "Chris Peralta",
       "owner_slug": "chris-peralta",
       "team_name": "Dustin Davis",
-      "acquisitions": 50,
+      "acquisitions": 51,
       "spent": 100
     },
     {
@@ -5392,7 +5478,7 @@
       "owner": "Marcus Jardinez",
       "owner_slug": "marcus-jardinez",
       "team_name": "Pausa de Hidratacion ",
-      "acquisitions": 40,
+      "acquisitions": 41,
       "spent": 100
     },
     {
@@ -5406,20 +5492,20 @@
       "owner": "George Duran",
       "owner_slug": "george-duran",
       "team_name": "NORTH KOREAN ALLY",
-      "acquisitions": 50,
+      "acquisitions": 51,
       "spent": 100
     },
     {
       "owner": "Junior Peralta",
       "owner_slug": "junior-peralta",
       "team_name": "find God",
-      "acquisitions": 70,
+      "acquisitions": 72,
       "spent": 100
     },
     {
       "owner": "Jordan van Leesten",
       "owner_slug": "jordan-van-leesten",
-      "team_name": "Maybe:",
+      "team_name": "Maybe: SUV Hong",
       "acquisitions": 10,
       "spent": 93
     },
@@ -5434,7 +5520,7 @@
       "owner": "derf punk",
       "owner_slug": "derf-punk",
       "team_name": "monke",
-      "acquisitions": 25,
+      "acquisitions": 26,
       "spent": 87
     },
     {
