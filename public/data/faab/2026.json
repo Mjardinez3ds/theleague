@@ -5446,6 +5446,21 @@
     {
       "week": 13,
       "date": "2026-12-05",
+      "owner": "Jordan van Leesten",
+      "owner_slug": "jordan-van-leesten",
+      "team_name": "Maybe: SUV Hong",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Emanuel Wilson"
+      ],
+      "dropped": [
+        "Adonai Mitchell"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-05",
       "owner": "Junior Peralta",
       "owner_slug": "junior-peralta",
       "team_name": "find God",
@@ -5457,6 +5472,109 @@
       "dropped": [
         "Kaytron Allen"
       ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-06",
+      "owner": "Junior Peralta",
+      "owner_slug": "junior-peralta",
+      "team_name": "find God",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Bo Nix"
+      ],
+      "dropped": [
+        "Hunter Henry"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-06",
+      "owner": "Matthew Taylor",
+      "owner_slug": "matthew-taylor",
+      "team_name": "Big Nix Energy",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Simi Fehoko"
+      ],
+      "dropped": [
+        "Roman Wilson"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-06",
+      "owner": "Chris Peralta",
+      "owner_slug": "chris-peralta",
+      "team_name": "Dustin Davis",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Pat Bryant"
+      ],
+      "dropped": [
+        "Mack Hollins"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-06",
+      "owner": "Kevin Llerena",
+      "owner_slug": "kevin-llerena",
+      "team_name": "Serving Punt",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Greg Dulcich"
+      ],
+      "dropped": [
+        "Drew Stevens"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-06",
+      "owner": "George Duran",
+      "owner_slug": "george-duran",
+      "team_name": "NORTH KOREAN ALLY",
+      "type": "WAIVER",
+      "bid": 0,
+      "added": [
+        "Marvin Harrison Jr."
+      ],
+      "dropped": [
+        "Rashid Shaheed"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-06",
+      "owner": "Junior Peralta",
+      "owner_slug": "junior-peralta",
+      "team_name": "find God",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Treylon Burks"
+      ],
+      "dropped": [
+        "Seth McGowan"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-06",
+      "owner": "Kevin Llerena",
+      "owner_slug": "kevin-llerena",
+      "team_name": "Serving Punt",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Austin Ekeler"
+      ],
+      "dropped": []
     }
   ],
   "team_totals": [
@@ -5464,14 +5582,14 @@
       "owner": "Chris Peralta",
       "owner_slug": "chris-peralta",
       "team_name": "Dustin Davis",
-      "acquisitions": 51,
+      "acquisitions": 52,
       "spent": 100
     },
     {
       "owner": "Kevin Llerena",
       "owner_slug": "kevin-llerena",
       "team_name": "Serving Punt",
-      "acquisitions": 32,
+      "acquisitions": 34,
       "spent": 100
     },
     {
@@ -5492,21 +5610,21 @@
       "owner": "George Duran",
       "owner_slug": "george-duran",
       "team_name": "NORTH KOREAN ALLY",
-      "acquisitions": 51,
+      "acquisitions": 52,
       "spent": 100
     },
     {
       "owner": "Junior Peralta",
       "owner_slug": "junior-peralta",
       "team_name": "find God",
-      "acquisitions": 72,
+      "acquisitions": 74,
       "spent": 100
     },
     {
       "owner": "Jordan van Leesten",
       "owner_slug": "jordan-van-leesten",
       "team_name": "Maybe: SUV Hong",
-      "acquisitions": 10,
+      "acquisitions": 11,
       "spent": 93
     },
     {
@@ -5527,7 +5645,7 @@
       "owner": "Matthew Taylor",
       "owner_slug": "matthew-taylor",
       "team_name": "Big Nix Energy",
-      "acquisitions": 11,
+      "acquisitions": 12,
       "spent": 60
     },
     {
