@@ -5566,6 +5566,21 @@
     {
       "week": 13,
       "date": "2026-12-06",
+      "owner": "Junior Peralta",
+      "owner_slug": "junior-peralta",
+      "team_name": "find God",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Ty Johnson"
+      ],
+      "dropped": [
+        "Bo Nix"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2026-12-06",
       "owner": "Kevin Llerena",
       "owner_slug": "kevin-llerena",
       "team_name": "Serving Punt",
@@ -5617,7 +5632,7 @@
       "owner": "Junior Peralta",
       "owner_slug": "junior-peralta",
       "team_name": "find God",
-      "acquisitions": 74,
+      "acquisitions": 75,
       "spent": 100
     },
     {
