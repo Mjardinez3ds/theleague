@@ -132,6 +132,17 @@
       "opponent_score": 152.42,
       "result": "L",
       "is_playoff": false
+    },
+    {
+      "week": 13,
+      "score": 91.3,
+      "team_name": "Dustin Davis",
+      "opponent": "derf punk",
+      "opponent_slug": "derf-punk",
+      "opponent_team": "monke",
+      "opponent_score": 126.38,
+      "result": "L",
+      "is_playoff": false
     }
   ]
 }

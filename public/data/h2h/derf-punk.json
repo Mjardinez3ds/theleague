@@ -20,6 +20,15 @@
       "pa": 905.14
     },
     {
+      "opponent": "Chris Peralta",
+      "opponent_slug": "chris-peralta",
+      "wins": 4,
+      "losses": 3,
+      "ties": 0,
+      "pf": 822.28,
+      "pa": 752.42
+    },
+    {
       "opponent": "Junior Peralta",
       "opponent_slug": "junior-peralta",
       "wins": 0,
@@ -27,15 +36,6 @@
       "ties": 0,
       "pf": 644.52,
       "pa": 695.14
-    },
-    {
-      "opponent": "Chris Peralta",
-      "opponent_slug": "chris-peralta",
-      "wins": 3,
-      "losses": 3,
-      "ties": 0,
-      "pf": 695.9,
-      "pa": 661.12
     },
     {
       "opponent": "George Duran",

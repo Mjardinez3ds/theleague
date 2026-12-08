@@ -92,6 +92,15 @@
       "pa": 468.32
     },
     {
+      "opponent": "Super Shyguy",
+      "opponent_slug": "super-shyguy",
+      "wins": 2,
+      "losses": 2,
+      "ties": 0,
+      "pf": 468.16,
+      "pa": 492.7
+    },
+    {
       "opponent": "Anthony Richardson",
       "opponent_slug": "anthony-richardson",
       "wins": 1,
@@ -108,15 +117,6 @@
       "ties": 0,
       "pf": 376.0,
       "pa": 312.02
-    },
-    {
-      "opponent": "Super Shyguy",
-      "opponent_slug": "super-shyguy",
-      "wins": 2,
-      "losses": 1,
-      "ties": 0,
-      "pf": 386.94,
-      "pa": 365.4
     },
     {
       "opponent": "Jordan van Leesten",

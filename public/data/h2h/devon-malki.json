@@ -20,6 +20,15 @@
       "pa": 1033.74
     },
     {
+      "opponent": "Kevin Liang",
+      "opponent_slug": "kevin-liang",
+      "wins": 4,
+      "losses": 5,
+      "ties": 0,
+      "pf": 1099.6,
+      "pa": 1126.4
+    },
+    {
       "opponent": "Kevin Llerena",
       "opponent_slug": "kevin-llerena",
       "wins": 6,
@@ -36,15 +45,6 @@
       "ties": 0,
       "pf": 1166.4,
       "pa": 987.82
-    },
-    {
-      "opponent": "Kevin Liang",
-      "opponent_slug": "kevin-liang",
-      "wins": 3,
-      "losses": 5,
-      "ties": 0,
-      "pf": 982.34,
-      "pa": 1026.0
     },
     {
       "opponent": "George Duran",

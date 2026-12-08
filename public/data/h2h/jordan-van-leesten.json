@@ -29,6 +29,15 @@
       "pa": 444.82
     },
     {
+      "opponent": "Matthew Taylor",
+      "opponent_slug": "matthew-taylor",
+      "wins": 1,
+      "losses": 1,
+      "ties": 0,
+      "pf": 293.4,
+      "pa": 296.7
+    },
+    {
       "opponent": "Kevin Llerena",
       "opponent_slug": "kevin-llerena",
       "wins": 1,
@@ -81,15 +90,6 @@
       "ties": 0,
       "pf": 223.5,
       "pa": 277.42
-    },
-    {
-      "opponent": "Matthew Taylor",
-      "opponent_slug": "matthew-taylor",
-      "wins": 0,
-      "losses": 1,
-      "ties": 0,
-      "pf": 131.08,
-      "pa": 199.62
     },
     {
       "opponent": "Super Shyguy",

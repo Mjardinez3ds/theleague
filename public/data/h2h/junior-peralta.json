@@ -74,6 +74,15 @@
       "pa": 644.52
     },
     {
+      "opponent": "Ricky Cano",
+      "opponent_slug": "ricky-cano",
+      "wins": 4,
+      "losses": 1,
+      "ties": 0,
+      "pf": 612.22,
+      "pa": 586.82
+    },
+    {
       "opponent": "Denniell Grijalva",
       "opponent_slug": "denniell-grijalva",
       "wins": 4,
@@ -81,15 +90,6 @@
       "ties": 0,
       "pf": 715.12,
       "pa": 642.22
-    },
-    {
-      "opponent": "Ricky Cano",
-      "opponent_slug": "ricky-cano",
-      "wins": 4,
-      "losses": 0,
-      "ties": 0,
-      "pf": 556.18,
-      "pa": 441.56
     },
     {
       "opponent": "Anthony Richardson",

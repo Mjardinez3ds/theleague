@@ -2,10 +2,10 @@
   "owner": "Kevin Liang",
   "slug": "kevin-liang",
   "wins": 39,
-  "losses": 41,
+  "losses": 42,
   "ties": 1,
-  "points_for": 9777.7,
-  "points_against": 10161.1,
+  "points_for": 9878.1,
+  "points_against": 10278.3,
   "titles": 1,
   "runners_up": 0,
   "thirds": 1,
@@ -70,14 +70,14 @@
       "year": 2026,
       "team_name": "CageDg00ner",
       "wins": 5,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "points_for": 1491.3,
-      "points_against": 1630.4,
+      "points_for": 1591.7,
+      "points_against": 1747.6,
       "finish": null,
       "league_size": 12
     }
   ],
-  "win_pct": 48.8,
-  "games": 81
+  "win_pct": 48.2,
+  "games": 82
 }

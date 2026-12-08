@@ -1,11 +1,11 @@
 {
   "owner": "Super Shyguy",
   "slug": "super-shyguy",
-  "wins": 25,
+  "wins": 26,
   "losses": 15,
   "ties": 0,
-  "points_for": 5109.9,
-  "points_against": 4534.7,
+  "points_for": 5237.2,
+  "points_against": 4615.9,
   "titles": 1,
   "runners_up": 0,
   "thirds": 0,
@@ -36,15 +36,15 @@
     {
       "year": 2026,
       "team_name": "Shyguy Snakes",
-      "wins": 6,
+      "wins": 7,
       "losses": 6,
       "ties": 0,
-      "points_for": 1545.6,
-      "points_against": 1497.0,
+      "points_for": 1672.9,
+      "points_against": 1578.2,
       "finish": null,
       "league_size": 12
     }
   ],
-  "win_pct": 62.5,
-  "games": 40
+  "win_pct": 63.4,
+  "games": 41
 }

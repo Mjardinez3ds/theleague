@@ -38,6 +38,15 @@
       "pa": 541.8
     },
     {
+      "opponent": "Junior Peralta",
+      "opponent_slug": "junior-peralta",
+      "wins": 1,
+      "losses": 4,
+      "ties": 0,
+      "pf": 586.82,
+      "pa": 612.22
+    },
+    {
       "opponent": "George Duran",
       "opponent_slug": "george-duran",
       "wins": 3,
@@ -45,15 +54,6 @@
       "ties": 0,
       "pf": 626.5,
       "pa": 540.36
-    },
-    {
-      "opponent": "Junior Peralta",
-      "opponent_slug": "junior-peralta",
-      "wins": 0,
-      "losses": 4,
-      "ties": 0,
-      "pf": 441.56,
-      "pa": 556.18
     },
     {
       "opponent": "derf punk",

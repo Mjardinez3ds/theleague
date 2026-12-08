@@ -132,6 +132,17 @@
       "opponent_score": 111.8,
       "result": "W",
       "is_playoff": false
+    },
+    {
+      "week": 13,
+      "score": 130.52,
+      "team_name": "Pausa de Hidratacion ",
+      "opponent": "George Duran",
+      "opponent_slug": "george-duran",
+      "opponent_team": "NORTH KOREAN ALLY",
+      "opponent_score": 95.26,
+      "result": "W",
+      "is_playoff": false
     }
   ]
 }

@@ -132,6 +132,17 @@
       "opponent_score": 127.84,
       "result": "L",
       "is_playoff": false
+    },
+    {
+      "week": 13,
+      "score": 95.26,
+      "team_name": "NORTH KOREAN ALLY",
+      "opponent": "Marcus Jardinez",
+      "opponent_slug": "marcus-jardinez",
+      "opponent_team": "Pausa de Hidratacion ",
+      "opponent_score": 130.52,
+      "result": "L",
+      "is_playoff": false
     }
   ]
 }

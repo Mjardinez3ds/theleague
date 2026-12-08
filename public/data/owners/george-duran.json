@@ -2,10 +2,10 @@
   "owner": "George Duran",
   "slug": "george-duran",
   "wins": 42,
-  "losses": 39,
+  "losses": 40,
   "ties": 0,
-  "points_for": 10070.8,
-  "points_against": 9792.7,
+  "points_for": 10166.0,
+  "points_against": 9923.2,
   "titles": 1,
   "runners_up": 1,
   "thirds": 1,
@@ -70,14 +70,14 @@
       "year": 2026,
       "team_name": "NORTH KOREAN ALLY",
       "wins": 7,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "points_for": 1550.6,
-      "points_against": 1361.2,
+      "points_for": 1645.9,
+      "points_against": 1491.8,
       "finish": null,
       "league_size": 12
     }
   ],
-  "win_pct": 51.9,
-  "games": 81
+  "win_pct": 51.2,
+  "games": 82
 }

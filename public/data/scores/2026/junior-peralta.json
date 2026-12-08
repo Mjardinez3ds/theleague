@@ -132,6 +132,17 @@
       "opponent_score": 109.92,
       "result": "W",
       "is_playoff": false
+    },
+    {
+      "week": 13,
+      "score": 56.04,
+      "team_name": "find God",
+      "opponent": "Ricky Cano",
+      "opponent_slug": "ricky-cano",
+      "opponent_team": "Its over for me \ud83c\udf74",
+      "opponent_score": 145.26,
+      "result": "L",
+      "is_playoff": false
     }
   ]
 }

@@ -119,6 +119,15 @@
       "pa": 215.86
     },
     {
+      "opponent": "Jordan van Leesten",
+      "opponent_slug": "jordan-van-leesten",
+      "wins": 1,
+      "losses": 1,
+      "ties": 0,
+      "pf": 296.7,
+      "pa": 293.4
+    },
+    {
       "opponent": "Denis Yanes",
       "opponent_slug": "denis-yanes",
       "wins": 2,
@@ -126,15 +135,6 @@
       "ties": 0,
       "pf": 298.24,
       "pa": 218.2
-    },
-    {
-      "opponent": "Jordan van Leesten",
-      "opponent_slug": "jordan-van-leesten",
-      "wins": 1,
-      "losses": 0,
-      "ties": 0,
-      "pf": 199.62,
-      "pa": 131.08
     },
     {
       "opponent": "Jared Brum",

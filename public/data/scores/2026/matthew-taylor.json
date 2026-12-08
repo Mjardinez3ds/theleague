@@ -132,6 +132,17 @@
       "opponent_score": 99.34,
       "result": "W",
       "is_playoff": false
+    },
+    {
+      "week": 13,
+      "score": 97.08,
+      "team_name": "Big Nix Energy",
+      "opponent": "Jordan van Leesten",
+      "opponent_slug": "jordan-van-leesten",
+      "opponent_team": "Maybe: SUV Hong",
+      "opponent_score": 162.32,
+      "result": "L",
+      "is_playoff": false
     }
   ]
 }

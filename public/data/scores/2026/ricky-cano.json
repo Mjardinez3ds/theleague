@@ -132,6 +132,17 @@
       "opponent_score": 138.62,
       "result": "L",
       "is_playoff": false
+    },
+    {
+      "week": 13,
+      "score": 145.26,
+      "team_name": "Its over for me \ud83c\udf74",
+      "opponent": "Junior Peralta",
+      "opponent_slug": "junior-peralta",
+      "opponent_team": "find God",
+      "opponent_score": 56.04,
+      "result": "W",
+      "is_playoff": false
     }
   ]
 }

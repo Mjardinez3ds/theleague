@@ -47,6 +47,15 @@
       "pa": 1047.66
     },
     {
+      "opponent": "derf punk",
+      "opponent_slug": "derf-punk",
+      "wins": 3,
+      "losses": 4,
+      "ties": 0,
+      "pf": 752.42,
+      "pa": 822.28
+    },
+    {
       "opponent": "Ricky Cano",
       "opponent_slug": "ricky-cano",
       "wins": 6,
@@ -72,15 +81,6 @@
       "ties": 0,
       "pf": 725.12,
       "pa": 701.76
-    },
-    {
-      "opponent": "derf punk",
-      "opponent_slug": "derf-punk",
-      "wins": 3,
-      "losses": 3,
-      "ties": 0,
-      "pf": 661.12,
-      "pa": 695.9
     },
     {
       "opponent": "Matthew Taylor",

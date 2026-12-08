@@ -132,6 +132,17 @@
       "opponent_score": 161.66,
       "result": "W",
       "is_playoff": false
+    },
+    {
+      "week": 13,
+      "score": 127.3,
+      "team_name": "Shyguy Snakes",
+      "opponent": "Kevin Llerena",
+      "opponent_slug": "kevin-llerena",
+      "opponent_team": "Serving Punt",
+      "opponent_score": 81.22,
+      "result": "W",
+      "is_playoff": false
     }
   ]
 }

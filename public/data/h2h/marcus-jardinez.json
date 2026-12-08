@@ -38,6 +38,15 @@
       "pa": 1166.4
     },
     {
+      "opponent": "George Duran",
+      "opponent_slug": "george-duran",
+      "wins": 5,
+      "losses": 4,
+      "ties": 0,
+      "pf": 978.74,
+      "pa": 1016.78
+    },
+    {
       "opponent": "derf punk",
       "opponent_slug": "derf-punk",
       "wins": 4,
@@ -54,15 +63,6 @@
       "ties": 0,
       "pf": 1037.7,
       "pa": 908.0
-    },
-    {
-      "opponent": "George Duran",
-      "opponent_slug": "george-duran",
-      "wins": 4,
-      "losses": 4,
-      "ties": 0,
-      "pf": 848.22,
-      "pa": 921.52
     },
     {
       "opponent": "Ricky Cano",

@@ -132,6 +132,17 @@
       "opponent_score": 95.82,
       "result": "W",
       "is_playoff": false
+    },
+    {
+      "week": 13,
+      "score": 162.32,
+      "team_name": "Maybe: SUV Hong",
+      "opponent": "Matthew Taylor",
+      "opponent_slug": "matthew-taylor",
+      "opponent_team": "Big Nix Energy",
+      "opponent_score": 97.08,
+      "result": "W",
+      "is_playoff": false
     }
   ]
 }

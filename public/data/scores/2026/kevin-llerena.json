@@ -132,6 +132,17 @@
       "opponent_score": 110.94,
       "result": "L",
       "is_playoff": false
+    },
+    {
+      "week": 13,
+      "score": 81.22,
+      "team_name": "Serving Punt",
+      "opponent": "Super Shyguy",
+      "opponent_slug": "super-shyguy",
+      "opponent_team": "Shyguy Snakes",
+      "opponent_score": 127.3,
+      "result": "L",
+      "is_playoff": false
     }
   ]
 }

@@ -132,6 +132,17 @@
       "opponent_score": 202.86,
       "result": "L",
       "is_playoff": false
+    },
+    {
+      "week": 13,
+      "score": 100.4,
+      "team_name": "CageDg00ner",
+      "opponent": "Devon Malki",
+      "opponent_slug": "devon-malki",
+      "opponent_team": "Ringless mush",
+      "opponent_score": 117.26,
+      "result": "L",
+      "is_playoff": false
     }
   ]
 }

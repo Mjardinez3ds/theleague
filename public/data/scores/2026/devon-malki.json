@@ -132,6 +132,17 @@
       "opponent_score": 139.14,
       "result": "L",
       "is_playoff": false
+    },
+    {
+      "week": 13,
+      "score": 117.26,
+      "team_name": "Ringless mush",
+      "opponent": "Kevin Liang",
+      "opponent_slug": "kevin-liang",
+      "opponent_team": "CageDg00ner",
+      "opponent_score": 100.4,
+      "result": "W",
+      "is_playoff": false
     }
   ]
 }

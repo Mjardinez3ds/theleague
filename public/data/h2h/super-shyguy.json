@@ -29,6 +29,15 @@
       "pa": 390.28
     },
     {
+      "opponent": "Kevin Llerena",
+      "opponent_slug": "kevin-llerena",
+      "wins": 2,
+      "losses": 2,
+      "ties": 0,
+      "pf": 492.7,
+      "pa": 468.16
+    },
+    {
       "opponent": "Marcus Jardinez",
       "opponent_slug": "marcus-jardinez",
       "wins": 1,
@@ -63,15 +72,6 @@
       "ties": 0,
       "pf": 526.66,
       "pa": 368.78
-    },
-    {
-      "opponent": "Kevin Llerena",
-      "opponent_slug": "kevin-llerena",
-      "wins": 1,
-      "losses": 2,
-      "ties": 0,
-      "pf": 365.4,
-      "pa": 386.94
     },
     {
       "opponent": "Junior Peralta",
