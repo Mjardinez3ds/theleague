@@ -5865,6 +5865,21 @@
       "dropped": [
         "Dominic Zvada"
       ]
+    },
+    {
+      "week": 14,
+      "date": "2026-12-11",
+      "owner": "Junior Peralta",
+      "owner_slug": "junior-peralta",
+      "team_name": "find God",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Ameer Abdullah"
+      ],
+      "dropped": [
+        "Jaylen Wright"
+      ]
     }
   ],
   "team_totals": [
@@ -5907,7 +5922,7 @@
       "owner": "Junior Peralta",
       "owner_slug": "junior-peralta",
       "team_name": "find God",
-      "acquisitions": 80,
+      "acquisitions": 81,
       "spent": 100
     },
     {
