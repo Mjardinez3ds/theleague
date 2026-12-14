@@ -5938,6 +5938,96 @@
       "dropped": [
         "De'Von Achane"
       ]
+    },
+    {
+      "week": 14,
+      "date": "2026-12-13",
+      "owner": "Junior Peralta",
+      "owner_slug": "junior-peralta",
+      "team_name": "find God",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Salvon Ahmed"
+      ],
+      "dropped": [
+        "Pat Freiermuth"
+      ]
+    },
+    {
+      "week": 14,
+      "date": "2026-12-13",
+      "owner": "Kevin Llerena",
+      "owner_slug": "kevin-llerena",
+      "team_name": "Serving Punt",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Joe Milton III"
+      ],
+      "dropped": [
+        "Fernando Mendoza"
+      ]
+    },
+    {
+      "week": 14,
+      "date": "2026-12-13",
+      "owner": "Kevin Llerena",
+      "owner_slug": "kevin-llerena",
+      "team_name": "Serving Punt",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Darius Cooper"
+      ],
+      "dropped": [
+        "Brandon Aiyuk"
+      ]
+    },
+    {
+      "week": 14,
+      "date": "2026-12-13",
+      "owner": "Junior Peralta",
+      "owner_slug": "junior-peralta",
+      "team_name": "find God",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Raheim Sanders"
+      ],
+      "dropped": [
+        "Salvon Ahmed"
+      ]
+    },
+    {
+      "week": 14,
+      "date": "2026-12-13",
+      "owner": "Junior Peralta",
+      "owner_slug": "junior-peralta",
+      "team_name": "find God",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Jaylen Wright"
+      ],
+      "dropped": [
+        "Kaytron Allen"
+      ]
+    },
+    {
+      "week": 14,
+      "date": "2026-12-13",
+      "owner": "Kevin Llerena",
+      "owner_slug": "kevin-llerena",
+      "team_name": "Serving Punt",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Keaton Mitchell"
+      ],
+      "dropped": [
+        "Samaje Perine"
+      ]
     }
   ],
   "team_totals": [
@@ -5952,7 +6042,7 @@
       "owner": "Kevin Llerena",
       "owner_slug": "kevin-llerena",
       "team_name": "Serving Punt",
-      "acquisitions": 35,
+      "acquisitions": 38,
       "spent": 100
     },
     {
@@ -5980,7 +6070,7 @@
       "owner": "Junior Peralta",
       "owner_slug": "junior-peralta",
       "team_name": "find God",
-      "acquisitions": 84,
+      "acquisitions": 87,
       "spent": 100
     },
     {
