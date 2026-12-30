@@ -280,3 +280,41 @@ export const getFaabOwner = (slug: string) =>
 
 export const getFaabSeason = (year: number) =>
   readJson<FaabSeason>(`faab/${year}.json`);
+
+// Current season's title game, written by build_championship() in
+// build_data.py while it is upcoming or in progress. `teams` is absent
+// (and `matchup: null`) whenever there is no title game this week.
+export type ChampionshipPathGame =
+  | { week: number; bye: true }
+  | {
+      week: number;
+      bye?: undefined;
+      opponent: string;
+      opponent_slug: string;
+      score: number;
+      opponent_score: number;
+      result: "W" | "L" | "T";
+    };
+
+export type ChampionshipTeam = {
+  owner: string;
+  owner_slug: string;
+  team_name: string;
+  seed: number | null;
+  wins: number;
+  losses: number;
+  ties: number;
+  score: number;
+  path: ChampionshipPathGame[];
+};
+
+export type Championship = {
+  year: number;
+  week?: number;
+  status?: "upcoming" | "live";
+  updated_at?: string;
+  teams?: ChampionshipTeam[];
+};
+
+export const getChampionship = () =>
+  readJson<Championship>("championship.json").catch(() => null);

@@ -7,7 +7,9 @@ import {
   getHistory,
   getLegacyChampions,
   getManagerScores,
+  getChampionship,
   type WeekResult,
+  type ChampionshipTeam,
 } from "@/lib/data";
 import SeasonCountdown from "@/components/SeasonCountdown";
 
@@ -16,11 +18,12 @@ export const dynamic = "force-static";
 type Game = WeekResult & { slug: string; owner: string };
 
 export default async function HomePage() {
-  const [season, meta, { seasons: history }, legacy] = await Promise.all([
+  const [season, meta, { seasons: history }, legacy, champGame] = await Promise.all([
     getUpcomingSeason(),
     getLeagueMeta(),
     getHistory(),
     getLegacyChampions(),
+    getChampionship(),
   ]);
   const year = meta.current_year;
   const standings = await getStandings(year);
@@ -40,6 +43,9 @@ export default async function HomePage() {
 
   const lastWeek = games.length ? Math.max(...games.map((g) => g.week)) : 0;
   const seasonOver = history.find((h) => h.year === year)?.champion ?? null;
+  // This season's title game, while it's still to be decided.
+  const finalists =
+    !seasonOver && champGame?.year === year && champGame.teams?.length === 2 ? champGame.teams : null;
 
   // Latest week's matchups, one card per game (taken from the winner's side).
   const weekGames = games.filter((g) => g.week === lastWeek);
@@ -124,7 +130,7 @@ export default async function HomePage() {
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full opacity-60" style={{ background: "var(--green)" }} />
                 <span className="relative inline-flex h-2 w-2 rounded-full" style={{ background: "var(--green)" }} />
               </span>
-              Underway · Week {lastWeek} is final
+              {finalists ? "Championship week" : "Underway"} · Week {lastWeek} is final
             </p>
           </>
         )}
@@ -142,6 +148,33 @@ export default async function HomePage() {
 
       {lastWeek === 0 && !seasonOver && (
         <SeasonCountdown isoDate={season.kickoff_date} label={season.kickoff_date_label} />
+      )}
+
+      {/* ---------- Championship preview ---------- */}
+      {finalists && champGame && (
+        <section>
+          <p className="mb-3 text-[11px] font-bold tracking-widest text-accent">
+            CHAMPIONSHIP · WEEK {champGame.week}
+          </p>
+          <div
+            className="rounded-3xl border border-accent/50 p-4"
+            style={{ background: "linear-gradient(160deg, rgba(255,196,0,0.16), var(--bg-elev) 60%)" }}
+          >
+            <div className="flex items-stretch gap-2">
+              <Finalist t={finalists[0]} live={champGame.status === "live"} titles={titlesBySlug.get(finalists[0].owner_slug)} />
+              <div className="flex flex-col items-center justify-center px-1">
+                <Trophy size={22} className="text-accent" aria-hidden />
+                <span className="mt-1 text-[10px] font-black tracking-widest text-muted">VS</span>
+              </div>
+              <Finalist t={finalists[1]} live={champGame.status === "live"} titles={titlesBySlug.get(finalists[1].owner_slug)} />
+            </div>
+            <p className="mt-3 text-center text-[11px] text-muted">
+              {champGame.status === "live"
+                ? `Scores as of ${shortDate(champGame.updated_at)} · site updates once a day`
+                : "Winner takes the title. Results post once ESPN finalizes the week."}
+            </p>
+          </div>
+        </section>
       )}
 
       {/* ---------- Latest week's scoreboard ---------- */}
@@ -251,6 +284,55 @@ export default async function HomePage() {
         </section>
       )}
     </div>
+  );
+}
+
+function shortDate(iso?: string) {
+  if (!iso) return "last update";
+  return new Date(iso).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "America/Los_Angeles" });
+}
+
+/** One side of the championship card: seed, name, record, score and road to the final. */
+function Finalist({ t, live, titles }: { t: ChampionshipTeam; live: boolean; titles?: number[] }) {
+  return (
+    <Link
+      href={`/managers/${t.owner_slug}`}
+      className="flex min-w-0 flex-1 flex-col items-center rounded-2xl px-2 py-3 text-center active:bg-elev-2"
+      style={{ background: "rgba(10,14,26,0.55)" }}
+    >
+      {t.seed != null && (
+        <span className="text-[10px] font-bold tracking-widest text-accent">#{t.seed} SEED</span>
+      )}
+      <span className="mt-1 w-full text-base font-black leading-tight">{t.owner}</span>
+      <span className="w-full truncate text-xs text-muted">{t.team_name}</span>
+      {titles?.length ? (
+        <span className="mt-1.5 flex h-4 items-center">
+          <ChampTag years={titles} />
+        </span>
+      ) : null}
+      {live ? (
+        <span className="mt-2 text-2xl font-black tabular-nums text-accent">{t.score.toFixed(2)}</span>
+      ) : (
+        <span className="mt-2 text-lg font-extrabold tabular-nums">
+          {t.wins}-{t.losses}
+          {t.ties ? `-${t.ties}` : ""}
+        </span>
+      )}
+      <ul className="mt-2 w-full space-y-0.5 text-[11px] leading-tight text-muted">
+        {t.path.map((g) => (
+          <li key={g.week} className="truncate tabular-nums">
+            {g.bye ? (
+              <>Wk {g.week} · First-round bye</>
+            ) : (
+              <>
+                Wk {g.week} · {g.result === "W" ? "Beat" : g.result === "L" ? "Lost to" : "Tied"}{" "}
+                {g.opponent.split(" ")[0]}
+              </>
+            )}
+          </li>
+        ))}
+      </ul>
+    </Link>
   );
 }
 

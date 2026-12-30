@@ -121,6 +121,7 @@ refresh independently of code deploys.
 | `public/data/careers.json` | All owners ranked by all-time win %. |
 | `public/data/owners/{slug}.json` | Per-owner career detail (every season). |
 | `public/data/history.json` | Per-season podium + toilet bowl. |
+| `public/data/championship.json` | Current season's title game while it is upcoming or live (finalists, seed, record, score, playoff path). `{year, matchup: null}` the rest of the time. Written by `build_championship()`. |
 | `src/lib/data.ts` | Typed JSON loaders + TypeScript types for every JSON shape. |
 | `src/app/layout.tsx` | Root shell. Sets PWA viewport, dark bg, bottom-nav padding. |
 | `src/app/page.tsx` | Home. In-season layout: hero card (current week, "Week N is final", 1st place / top PPG / high score), latest completed week's scoreboard (top-score + closest-game tags), standings snapshot with a last-5 form guide, and a champions grid (legacy + ESPN history). Before Week 1 the hero says kickoff is coming and `SeasonCountdown` shows. Once the current year has a champion, the hero says the season is over. All state comes from the data, so it needs no manual switching. |
@@ -641,6 +642,25 @@ Phase 2 candidates (pick based on which gets clicks):
 ---
 
 ## Changelog
+
+### 2026-12-30 (later) — Championship card on Home
+
+**Why:** the site only shows completed weeks, so nothing on it said the
+title game was happening (Week 17: Matthew Taylor vs Jordan van Leesten).
+
+**What:** `build_championship()` writes `championship.json` when the
+winners' bracket is down to one game. Home shows a Championship card and
+"Championship week" in the hero. It disappears once `history.json` has a
+champion for the year. Scores show if a refresh lands mid-week, labelled
+with the refresh date. `build_scores` still leaves out the live week.
+**Not yet seen with real data:** the live-score state, and the switch to
+"Season over" once ESPN sets `final_standing`. Check both after Week 17.
+
+Both George aliases are now in sportsbook-bot (`fantasy_espn.py`,
+`fantasy_stats.py`), so that follow-up is done.
+
+**Files changed:** `scripts/build_data.py`, `src/lib/data.ts`,
+`src/app/page.tsx`, `public/data/championship.json` (new), `AGENTS.md`.
 
 ### 2026-12-30 — Daily refresh unblocked (George renamed his ESPN account again)
 

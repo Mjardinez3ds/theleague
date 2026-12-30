@@ -843,6 +843,91 @@ def build_faab(
     print(f"  faab: wrote {len(owners_data)} per-owner files")
 
 
+def build_championship(lg, canonical_by_raw: dict, display_by_canonical: dict,
+                       slug_by_canonical: dict) -> None:
+    """
+    The current season's title game, written while it is still to be played
+    (or in progress) so the Home page can preview it. build_scores() leaves
+    out the in-progress week on purpose, so without this file the site has
+    no idea a championship is happening.
+
+    Writes public/data/championship.json:
+      {year, week, status: "upcoming"|"live", updated_at,
+       teams: [{owner, owner_slug, team_name, seed, wins, losses, ties,
+                score, path: [{week, opponent, opponent_slug, score,
+                               opponent_score, result} | {week, bye: true}]}]}
+    or {year, matchup: null} when there is no title game this week (regular
+    season, earlier playoff rounds, or the season is final - at that point
+    history.json has the champion).
+    """
+    empty = {"year": lg.year, "matchup": None}
+    in_progress = any(getattr(t, "final_standing", 0) == 0 for t in lg.teams)
+    reg_weeks = getattr(lg.settings, "reg_season_count", 14)
+    wk = lg.current_week
+    if not in_progress or wk <= reg_weeks:
+        write_json("championship.json", empty)
+        return
+
+    def winners(week):
+        try:
+            return [m for m in lg.box_scores(week)
+                    if getattr(m, "matchup_type", "") == "WINNERS_BRACKET"]
+        except Exception:
+            return []
+
+    final = [m for m in winners(wk) if m.home_team and m.away_team]
+    # The title game is the week the winners' bracket is down to one game.
+    if len(final) != 1 or len(winners(wk)) != 1:
+        write_json("championship.json", empty)
+        return
+    m = final[0]
+
+    def who(team):
+        cid = canonical_by_raw.get(_raw_owner_id(team), "")
+        return display_by_canonical.get(cid, "?"), slug_by_canonical.get(cid, "unknown")
+
+    seed_by_id = {t.team_id: i + 1 for i, t in enumerate(lg.standings())}
+
+    # Each finalist's road through the winners' bracket (byes included).
+    paths: dict[int, list] = {m.home_team.team_id: [], m.away_team.team_id: []}
+    for w in range(reg_weeks + 1, wk):
+        for g in winners(w):
+            sides = [(g.home_team, g.home_score, g.away_team, g.away_score),
+                     (g.away_team, g.away_score, g.home_team, g.home_score)]
+            for me, my, opp, theirs in sides:
+                if me is None or me.team_id not in paths:
+                    continue
+                if opp is None:
+                    paths[me.team_id].append({"week": w, "bye": True})
+                    continue
+                o_name, o_slug = who(opp)
+                my, theirs = round(float(my or 0), 2), round(float(theirs or 0), 2)
+                paths[me.team_id].append({
+                    "week": w, "opponent": o_name, "opponent_slug": o_slug,
+                    "score": my, "opponent_score": theirs,
+                    "result": "W" if my > theirs else ("T" if my == theirs else "L"),
+                })
+
+    teams = []
+    for team, score in ((m.home_team, m.home_score), (m.away_team, m.away_score)):
+        name, slug = who(team)
+        teams.append({
+            "owner": name, "owner_slug": slug, "team_name": team.team_name or "?",
+            "seed": seed_by_id.get(team.team_id),
+            "wins": team.wins, "losses": team.losses, "ties": getattr(team, "ties", 0),
+            "score": round(float(score or 0), 2),
+            "path": paths[team.team_id],
+        })
+    teams.sort(key=lambda t: t["seed"] or 99)
+    live = any(t["score"] for t in teams)
+    write_json("championship.json", {
+        "year": lg.year, "week": wk, "status": "live" if live else "upcoming",
+        "updated_at": datetime.now(timezone.utc).isoformat(),
+        "teams": teams,
+    })
+    print(f"  championship: week {wk} {teams[0]['owner']} vs {teams[1]['owner']} ({'live' if live else 'upcoming'})")
+
+
 def main():
     print(f"Building site data for league {LEAGUE_ID}…")
     started = time.time()
@@ -1062,6 +1147,14 @@ def main():
                                         archives, display_by_slug)
     except Exception as e:
         print(f"  ! scores error: {e}")
+
+    # ---------- championship preview (current season's title game) ----------
+    if CURRENT_YEAR in leagues_by_year:
+        try:
+            build_championship(leagues_by_year[CURRENT_YEAR], canonical_by_raw,
+                               display_by_canonical, slug_by_canonical)
+        except Exception as e:
+            print(f"  ! championship error: {e}")
 
     # ---------- draft picks (one file per owner per year) ----------
     for yr, lg in leagues_by_year.items():
