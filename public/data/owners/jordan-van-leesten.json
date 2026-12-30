@@ -2,10 +2,10 @@
   "owner": "Jordan van Leesten",
   "slug": "jordan-van-leesten",
   "wins": 15,
-  "losses": 12,
+  "losses": 13,
   "ties": 0,
-  "points_for": 3553.6,
-  "points_against": 3492.3,
+  "points_for": 3729.3,
+  "points_against": 3684.9,
   "titles": 0,
   "runners_up": 0,
   "thirds": 0,
@@ -24,16 +24,16 @@
     },
     {
       "year": 2026,
-      "team_name": "Maybe:",
+      "team_name": "Maybe: SUV Hong",
       "wins": 10,
-      "losses": 3,
+      "losses": 4,
       "ties": 0,
-      "points_for": 1815.5,
-      "points_against": 1600.6,
+      "points_for": 1991.2,
+      "points_against": 1793.2,
       "finish": null,
       "league_size": 12
     }
   ],
-  "win_pct": 55.6,
-  "games": 27
+  "win_pct": 53.6,
+  "games": 28
 }

@@ -4,7 +4,7 @@
     {
       "week": 1,
       "score": 120.5,
-      "team_name": "NORTH KOREAN ALLY",
+      "team_name": "SLOB",
       "opponent": "Junior Peralta",
       "opponent_slug": "junior-peralta",
       "opponent_team": "find God",
@@ -15,7 +15,7 @@
     {
       "week": 2,
       "score": 80.06,
-      "team_name": "NORTH KOREAN ALLY",
+      "team_name": "SLOB",
       "opponent": "Marcus Jardinez",
       "opponent_slug": "marcus-jardinez",
       "opponent_team": "Pausa de Hidratacion ",
@@ -26,7 +26,7 @@
     {
       "week": 3,
       "score": 124.48,
-      "team_name": "NORTH KOREAN ALLY",
+      "team_name": "SLOB",
       "opponent": "derf punk",
       "opponent_slug": "derf-punk",
       "opponent_team": "monke",
@@ -37,7 +37,7 @@
     {
       "week": 4,
       "score": 131.58,
-      "team_name": "NORTH KOREAN ALLY",
+      "team_name": "SLOB",
       "opponent": "Devon Malki",
       "opponent_slug": "devon-malki",
       "opponent_team": "Ringless mush",
@@ -48,7 +48,7 @@
     {
       "week": 5,
       "score": 157.02,
-      "team_name": "NORTH KOREAN ALLY",
+      "team_name": "SLOB",
       "opponent": "Chris Peralta",
       "opponent_slug": "chris-peralta",
       "opponent_team": "Dustin Davis",
@@ -59,7 +59,7 @@
     {
       "week": 6,
       "score": 175.94,
-      "team_name": "NORTH KOREAN ALLY",
+      "team_name": "SLOB",
       "opponent": "Kevin Liang",
       "opponent_slug": "kevin-liang",
       "opponent_team": "CageDg00ner",
@@ -70,7 +70,7 @@
     {
       "week": 7,
       "score": 127.52,
-      "team_name": "NORTH KOREAN ALLY",
+      "team_name": "SLOB",
       "opponent": "Ricky Cano",
       "opponent_slug": "ricky-cano",
       "opponent_team": "Its over for me \ud83c\udf74",
@@ -81,7 +81,7 @@
     {
       "week": 8,
       "score": 85.0,
-      "team_name": "NORTH KOREAN ALLY",
+      "team_name": "SLOB",
       "opponent": "Matthew Taylor",
       "opponent_slug": "matthew-taylor",
       "opponent_team": "Big Nix Energy",
@@ -92,7 +92,7 @@
     {
       "week": 9,
       "score": 112.28,
-      "team_name": "NORTH KOREAN ALLY",
+      "team_name": "SLOB",
       "opponent": "Super Shyguy",
       "opponent_slug": "super-shyguy",
       "opponent_team": "Shyguy Snakes",
@@ -103,7 +103,7 @@
     {
       "week": 10,
       "score": 188.38,
-      "team_name": "NORTH KOREAN ALLY",
+      "team_name": "SLOB",
       "opponent": "Kevin Llerena",
       "opponent_slug": "kevin-llerena",
       "opponent_team": "Serving Punt",
@@ -114,10 +114,10 @@
     {
       "week": 11,
       "score": 137.94,
-      "team_name": "NORTH KOREAN ALLY",
+      "team_name": "SLOB",
       "opponent": "Jordan van Leesten",
       "opponent_slug": "jordan-van-leesten",
-      "opponent_team": "Maybe:",
+      "opponent_team": "Maybe: SUV Hong",
       "opponent_score": 93.06,
       "result": "W",
       "is_playoff": false
@@ -125,7 +125,7 @@
     {
       "week": 12,
       "score": 109.92,
-      "team_name": "NORTH KOREAN ALLY",
+      "team_name": "SLOB",
       "opponent": "Junior Peralta",
       "opponent_slug": "junior-peralta",
       "opponent_team": "find God",
@@ -136,13 +136,46 @@
     {
       "week": 13,
       "score": 95.26,
-      "team_name": "NORTH KOREAN ALLY",
+      "team_name": "SLOB",
       "opponent": "Marcus Jardinez",
       "opponent_slug": "marcus-jardinez",
       "opponent_team": "Pausa de Hidratacion ",
       "opponent_score": 130.52,
       "result": "L",
       "is_playoff": false
+    },
+    {
+      "week": 14,
+      "score": 98.5,
+      "team_name": "SLOB",
+      "opponent": "derf punk",
+      "opponent_slug": "derf-punk",
+      "opponent_team": "monke",
+      "opponent_score": 91.56,
+      "result": "W",
+      "is_playoff": false
+    },
+    {
+      "week": 15,
+      "score": 134.04,
+      "team_name": "SLOB",
+      "opponent": "Super Shyguy",
+      "opponent_slug": "super-shyguy",
+      "opponent_team": "Shyguy Snakes",
+      "opponent_score": 140.9,
+      "result": "L",
+      "is_playoff": true
+    },
+    {
+      "week": 16,
+      "score": 117.54,
+      "team_name": "SLOB",
+      "opponent": "Kevin Liang",
+      "opponent_slug": "kevin-liang",
+      "opponent_team": "CageDg00ner",
+      "opponent_score": 68.74,
+      "result": "W",
+      "is_playoff": true
     }
   ]
 }

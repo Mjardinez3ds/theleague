@@ -20,6 +20,15 @@
       "pa": 347.22
     },
     {
+      "opponent": "Marcus Jardinez",
+      "opponent_slug": "marcus-jardinez",
+      "wins": 3,
+      "losses": 0,
+      "ties": 0,
+      "pf": 379.34,
+      "pa": 339.82
+    },
+    {
       "opponent": "George Duran",
       "opponent_slug": "george-duran",
       "wins": 1,
@@ -38,6 +47,15 @@
       "pa": 296.7
     },
     {
+      "opponent": "Super Shyguy",
+      "opponent_slug": "super-shyguy",
+      "wins": 1,
+      "losses": 1,
+      "ties": 0,
+      "pf": 307.7,
+      "pa": 308.42
+    },
+    {
       "opponent": "Kevin Llerena",
       "opponent_slug": "kevin-llerena",
       "wins": 1,
@@ -54,15 +72,6 @@
       "ties": 0,
       "pf": 241.42,
       "pa": 216.66
-    },
-    {
-      "opponent": "Marcus Jardinez",
-      "opponent_slug": "marcus-jardinez",
-      "wins": 2,
-      "losses": 0,
-      "ties": 0,
-      "pf": 255.08,
-      "pa": 232.68
     },
     {
       "opponent": "Devon Malki",
@@ -90,15 +99,6 @@
       "ties": 0,
       "pf": 223.5,
       "pa": 277.42
-    },
-    {
-      "opponent": "Super Shyguy",
-      "opponent_slug": "super-shyguy",
-      "wins": 1,
-      "losses": 0,
-      "ties": 0,
-      "pf": 132.06,
-      "pa": 115.84
     },
     {
       "opponent": "derf punk",

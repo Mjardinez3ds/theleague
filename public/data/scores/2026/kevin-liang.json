@@ -51,7 +51,7 @@
       "team_name": "CageDg00ner",
       "opponent": "Jordan van Leesten",
       "opponent_slug": "jordan-van-leesten",
-      "opponent_team": "Maybe:",
+      "opponent_team": "Maybe: SUV Hong",
       "opponent_score": 166.84,
       "result": "L",
       "is_playoff": false
@@ -62,7 +62,7 @@
       "team_name": "CageDg00ner",
       "opponent": "George Duran",
       "opponent_slug": "george-duran",
-      "opponent_team": "NORTH KOREAN ALLY",
+      "opponent_team": "SLOB",
       "opponent_score": 175.94,
       "result": "L",
       "is_playoff": false
@@ -143,6 +143,39 @@
       "opponent_score": 117.26,
       "result": "L",
       "is_playoff": false
+    },
+    {
+      "week": 14,
+      "score": 98.82,
+      "team_name": "CageDg00ner",
+      "opponent": "Kevin Llerena",
+      "opponent_slug": "kevin-llerena",
+      "opponent_team": "Serving Punt",
+      "opponent_score": 69.26,
+      "result": "W",
+      "is_playoff": false
+    },
+    {
+      "week": 15,
+      "score": 108.16,
+      "team_name": "CageDg00ner",
+      "opponent": "Marcus Jardinez",
+      "opponent_slug": "marcus-jardinez",
+      "opponent_team": "Pausa de Hidratacion ",
+      "opponent_score": 160.28,
+      "result": "L",
+      "is_playoff": true
+    },
+    {
+      "week": 16,
+      "score": 68.74,
+      "team_name": "CageDg00ner",
+      "opponent": "George Duran",
+      "opponent_slug": "george-duran",
+      "opponent_team": "SLOB",
+      "opponent_score": 117.54,
+      "result": "L",
+      "is_playoff": true
     }
   ]
 }

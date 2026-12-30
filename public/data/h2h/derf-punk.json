@@ -14,10 +14,10 @@
       "opponent": "Devon Malki",
       "opponent_slug": "devon-malki",
       "wins": 4,
-      "losses": 3,
+      "losses": 4,
       "ties": 0,
-      "pf": 843.46,
-      "pa": 905.14
+      "pf": 940.02,
+      "pa": 1011.04
     },
     {
       "opponent": "Chris Peralta",
@@ -41,10 +41,19 @@
       "opponent": "George Duran",
       "opponent_slug": "george-duran",
       "wins": 3,
-      "losses": 2,
+      "losses": 3,
       "ties": 0,
-      "pf": 494.28,
-      "pa": 512.62
+      "pf": 585.84,
+      "pa": 611.12
+    },
+    {
+      "opponent": "Ricky Cano",
+      "opponent_slug": "ricky-cano",
+      "wins": 1,
+      "losses": 4,
+      "ties": 0,
+      "pf": 522.42,
+      "pa": 549.8
     },
     {
       "opponent": "Denniell Grijalva",
@@ -54,15 +63,6 @@
       "ties": 0,
       "pf": 426.78,
       "pa": 511.0
-    },
-    {
-      "opponent": "Ricky Cano",
-      "opponent_slug": "ricky-cano",
-      "wins": 1,
-      "losses": 3,
-      "ties": 0,
-      "pf": 427.92,
-      "pa": 452.82
     },
     {
       "opponent": "Kevin Liang",

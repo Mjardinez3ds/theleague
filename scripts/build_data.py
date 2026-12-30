@@ -82,6 +82,7 @@ def _raw_owner_id(team) -> str:
 # Keep in sync with sportsbook-bot's fantasy_espn.py.
 NAME_ALIASES: dict[str, tuple[str, str]] = {
     "ally of kim": ("George", "Duran"),   # George renamed his ESPN account (seen 2026-11-16)
+    "physical slob": ("George", "Duran"), # George renamed again (seen 2026-12-30)
 }
 
 

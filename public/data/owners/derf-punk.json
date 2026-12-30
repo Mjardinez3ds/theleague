@@ -2,10 +2,10 @@
   "owner": "derf punk",
   "slug": "derf-punk",
   "wins": 22,
-  "losses": 32,
+  "losses": 33,
   "ties": 1,
-  "points_for": 6197.3,
-  "points_against": 6417.4,
+  "points_for": 6288.9,
+  "points_against": 6515.9,
   "titles": 1,
   "runners_up": 0,
   "thirds": 0,
@@ -48,14 +48,14 @@
       "year": 2026,
       "team_name": "monke",
       "wins": 6,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "points_for": 1518.1,
-      "points_against": 1616.7,
+      "points_for": 1609.6,
+      "points_against": 1715.2,
       "finish": null,
       "league_size": 12
     }
   ],
-  "win_pct": 40.9,
-  "games": 55
+  "win_pct": 40.2,
+  "games": 56
 }

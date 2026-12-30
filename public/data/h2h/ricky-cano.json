@@ -11,6 +11,24 @@
       "pa": 934.02
     },
     {
+      "opponent": "Kevin Llerena",
+      "opponent_slug": "kevin-llerena",
+      "wins": 4,
+      "losses": 2,
+      "ties": 0,
+      "pf": 663.74,
+      "pa": 696.06
+    },
+    {
+      "opponent": "Marcus Jardinez",
+      "opponent_slug": "marcus-jardinez",
+      "wins": 4,
+      "losses": 2,
+      "ties": 0,
+      "pf": 754.1,
+      "pa": 662.88
+    },
+    {
       "opponent": "Devon Malki",
       "opponent_slug": "devon-malki",
       "wins": 4,
@@ -18,24 +36,6 @@
       "ties": 0,
       "pf": 729.74,
       "pa": 650.22
-    },
-    {
-      "opponent": "Kevin Llerena",
-      "opponent_slug": "kevin-llerena",
-      "wins": 3,
-      "losses": 2,
-      "ties": 0,
-      "pf": 553.66,
-      "pa": 603.76
-    },
-    {
-      "opponent": "Marcus Jardinez",
-      "opponent_slug": "marcus-jardinez",
-      "wins": 3,
-      "losses": 2,
-      "ties": 0,
-      "pf": 585.26,
-      "pa": 541.8
     },
     {
       "opponent": "Junior Peralta",
@@ -58,11 +58,11 @@
     {
       "opponent": "derf punk",
       "opponent_slug": "derf-punk",
-      "wins": 3,
+      "wins": 4,
       "losses": 1,
       "ties": 0,
-      "pf": 452.82,
-      "pa": 427.92
+      "pf": 549.8,
+      "pa": 522.42
     },
     {
       "opponent": "Kevin Liang",

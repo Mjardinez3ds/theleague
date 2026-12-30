@@ -4,29 +4,29 @@
     {
       "opponent": "Kevin Llerena",
       "opponent_slug": "kevin-llerena",
-      "wins": 5,
+      "wins": 6,
       "losses": 5,
       "ties": 0,
-      "pf": 1155.54,
-      "pa": 1216.06
+      "pf": 1254.36,
+      "pa": 1285.32
     },
     {
       "opponent": "Marcus Jardinez",
       "opponent_slug": "marcus-jardinez",
       "wins": 5,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "pf": 1273.4,
-      "pa": 1227.86
+      "pf": 1381.56,
+      "pa": 1388.14
     },
     {
       "opponent": "George Duran",
       "opponent_slug": "george-duran",
       "wins": 5,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "pf": 1344.22,
-      "pa": 1247.98
+      "pf": 1412.96,
+      "pa": 1365.52
     },
     {
       "opponent": "Devon Malki",

@@ -467,6 +467,14 @@ in `build_data.py` maps the new name back to the real person. Add an entry
 whenever this happens, then **delete the stale `{new-slug}.json` files**
 (the script never removes files). The bot's `fantasy_espn.py` needs the same alias.
 
+**It happens repeatedly.** George renamed again to "Physical Slob"
+(seen 2026-12-30). The new `physical-slob` manager failed the audit, which
+blocked the daily refresh from **Dec 15 to Dec 30** with no visible error
+on the site. Symptom: data commits stop, and a local
+`build_data.py` writes a new `owners/{unknown-slug}.json`. If the refresh
+stalls, run `build_data.py` + `audit_data.py` locally first and check for
+an unfamiliar slug.
+
 ### Yahoo seasons: the API is closed, so read the web pages
 
 The 2021 season was on Yahoo (league `1272267`, "The NFTFF League"). What
@@ -633,6 +641,19 @@ Phase 2 candidates (pick based on which gets clicks):
 ---
 
 ## Changelog
+
+### 2026-12-30 — Daily refresh unblocked (George renamed his ESPN account again)
+
+**Why:** no data commits since Dec 15. The ESPN cookie still works. George
+renamed his account from "ALLY OF KIM" to "Physical Slob", so the build
+split him into a new `physical-slob` manager, and the audit (h2h ==
+scores, duplicate draft picks) failed and blocked the commit.
+
+**What:** added `"physical slob"` to `NAME_ALIASES`, deleted the stale
+`physical-slob` files, rebuilt through Week 17. Audit 0 failures, and
+2020-2025 standings + history are unchanged. sportsbook-bot needs both aliases.
+
+**Files changed:** `scripts/build_data.py`, `public/data/**`, `AGENTS.md`.
 
 ### 2026-11-16 (later) — "2020" season added (old ESPN league, played fall 2019)
 

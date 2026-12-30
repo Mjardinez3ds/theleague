@@ -2,7 +2,7 @@
   "slug": "george-duran",
   "owner": "George Duran",
   "totals": {
-    "acquisitions": 333,
+    "acquisitions": 341,
     "spent": 371,
     "biggest_bid": {
       "year": 2026,
@@ -15,8 +15,8 @@
   "by_year": [
     {
       "year": 2026,
-      "team_name": "NORTH KOREAN ALLY",
-      "acquisitions": 56,
+      "team_name": "SLOB",
+      "acquisitions": 64,
       "spent": 100
     },
     {

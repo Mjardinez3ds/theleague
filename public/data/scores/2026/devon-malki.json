@@ -40,7 +40,7 @@
       "team_name": "Ringless mush",
       "opponent": "George Duran",
       "opponent_slug": "george-duran",
-      "opponent_team": "NORTH KOREAN ALLY",
+      "opponent_team": "SLOB",
       "opponent_score": 131.58,
       "result": "L",
       "is_playoff": false
@@ -95,7 +95,7 @@
       "team_name": "Ringless mush",
       "opponent": "Jordan van Leesten",
       "opponent_slug": "jordan-van-leesten",
-      "opponent_team": "Maybe:",
+      "opponent_team": "Maybe: SUV Hong",
       "opponent_score": 154.3,
       "result": "L",
       "is_playoff": false
@@ -143,6 +143,39 @@
       "opponent_score": 100.4,
       "result": "W",
       "is_playoff": false
+    },
+    {
+      "week": 14,
+      "score": 130.78,
+      "team_name": "Ringless mush",
+      "opponent": "Chris Peralta",
+      "opponent_slug": "chris-peralta",
+      "opponent_team": "Dustin Davis",
+      "opponent_score": 132.8,
+      "result": "L",
+      "is_playoff": false
+    },
+    {
+      "week": 15,
+      "score": 148.64,
+      "team_name": "Ringless mush",
+      "opponent": "Chris Peralta",
+      "opponent_slug": "chris-peralta",
+      "opponent_team": "Dustin Davis",
+      "opponent_score": 113.0,
+      "result": "W",
+      "is_playoff": true
+    },
+    {
+      "week": 16,
+      "score": 105.9,
+      "team_name": "Ringless mush",
+      "opponent": "derf punk",
+      "opponent_slug": "derf-punk",
+      "opponent_team": "monke",
+      "opponent_score": 96.56,
+      "result": "W",
+      "is_playoff": true
     }
   ]
 }

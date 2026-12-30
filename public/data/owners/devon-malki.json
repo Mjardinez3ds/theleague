@@ -2,10 +2,10 @@
   "owner": "Devon Malki",
   "slug": "devon-malki",
   "wins": 37,
-  "losses": 45,
+  "losses": 46,
   "ties": 0,
-  "points_for": 10259.6,
-  "points_against": 10213.9,
+  "points_for": 10390.4,
+  "points_against": 10346.7,
   "titles": 0,
   "runners_up": 0,
   "thirds": 0,
@@ -70,14 +70,14 @@
       "year": 2026,
       "team_name": "Ringless mush",
       "wins": 3,
-      "losses": 10,
+      "losses": 11,
       "ties": 0,
-      "points_for": 1492.4,
-      "points_against": 1607.7,
+      "points_for": 1623.2,
+      "points_against": 1740.5,
       "finish": null,
       "league_size": 12
     }
   ],
-  "win_pct": 45.1,
-  "games": 82
+  "win_pct": 44.6,
+  "games": 83
 }

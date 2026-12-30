@@ -2,6 +2,15 @@
   "slug": "matthew-taylor",
   "records": [
     {
+      "opponent": "Junior Peralta",
+      "opponent_slug": "junior-peralta",
+      "wins": 4,
+      "losses": 4,
+      "ties": 0,
+      "pf": 953.88,
+      "pa": 924.6
+    },
+    {
       "opponent": "Kevin Llerena",
       "opponent_slug": "kevin-llerena",
       "wins": 7,
@@ -9,15 +18,6 @@
       "ties": 0,
       "pf": 1028.64,
       "pa": 930.02
-    },
-    {
-      "opponent": "Junior Peralta",
-      "opponent_slug": "junior-peralta",
-      "wins": 3,
-      "losses": 4,
-      "ties": 0,
-      "pf": 791.34,
-      "pa": 832.92
     },
     {
       "opponent": "George Duran",
@@ -56,6 +56,15 @@
       "pa": 622.68
     },
     {
+      "opponent": "Super Shyguy",
+      "opponent_slug": "super-shyguy",
+      "wins": 1,
+      "losses": 4,
+      "ties": 0,
+      "pf": 497.62,
+      "pa": 633.76
+    },
+    {
       "opponent": "derf punk",
       "opponent_slug": "derf-punk",
       "wins": 3,
@@ -72,15 +81,6 @@
       "ties": 0,
       "pf": 486.64,
       "pa": 431.88
-    },
-    {
-      "opponent": "Super Shyguy",
-      "opponent_slug": "super-shyguy",
-      "wins": 0,
-      "losses": 4,
-      "ties": 0,
-      "pf": 368.78,
-      "pa": 526.66
     },
     {
       "opponent": "Denniell Grijalva",

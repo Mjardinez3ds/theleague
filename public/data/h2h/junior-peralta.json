@@ -11,6 +11,15 @@
       "pa": 1588.1
     },
     {
+      "opponent": "Chris Peralta",
+      "opponent_slug": "chris-peralta",
+      "wins": 4,
+      "losses": 6,
+      "ties": 0,
+      "pf": 1251.14,
+      "pa": 1312.06
+    },
+    {
       "opponent": "Devon Malki",
       "opponent_slug": "devon-malki",
       "wins": 8,
@@ -20,22 +29,13 @@
       "pa": 1238.52
     },
     {
-      "opponent": "Chris Peralta",
-      "opponent_slug": "chris-peralta",
-      "wins": 3,
-      "losses": 6,
-      "ties": 0,
-      "pf": 1113.56,
-      "pa": 1211.24
-    },
-    {
       "opponent": "Kevin Llerena",
       "opponent_slug": "kevin-llerena",
       "wins": 6,
-      "losses": 2,
+      "losses": 3,
       "ties": 0,
-      "pf": 1010.64,
-      "pa": 785.18
+      "pf": 1103.72,
+      "pa": 899.68
     },
     {
       "opponent": "Marcus Jardinez",
@@ -47,6 +47,15 @@
       "pa": 1037.7
     },
     {
+      "opponent": "Matthew Taylor",
+      "opponent_slug": "matthew-taylor",
+      "wins": 4,
+      "losses": 4,
+      "ties": 0,
+      "pf": 924.6,
+      "pa": 953.88
+    },
+    {
       "opponent": "Kevin Liang",
       "opponent_slug": "kevin-liang",
       "wins": 3,
@@ -54,15 +63,6 @@
       "ties": 0,
       "pf": 852.54,
       "pa": 874.24
-    },
-    {
-      "opponent": "Matthew Taylor",
-      "opponent_slug": "matthew-taylor",
-      "wins": 4,
-      "losses": 3,
-      "ties": 0,
-      "pf": 832.92,
-      "pa": 791.34
     },
     {
       "opponent": "derf punk",

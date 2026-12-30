@@ -1,11 +1,11 @@
 {
   "owner": "Chris Peralta",
   "slug": "chris-peralta",
-  "wins": 46,
+  "wins": 47,
   "losses": 36,
   "ties": 0,
-  "points_for": 10281.0,
-  "points_against": 10131.2,
+  "points_for": 10413.8,
+  "points_against": 10262.0,
   "titles": 0,
   "runners_up": 2,
   "thirds": 1,
@@ -69,15 +69,15 @@
     {
       "year": 2026,
       "team_name": "Dustin Davis",
-      "wins": 3,
+      "wins": 4,
       "losses": 10,
       "ties": 0,
-      "points_for": 1484.9,
-      "points_against": 1714.5,
+      "points_for": 1617.7,
+      "points_against": 1845.3,
       "finish": null,
       "league_size": 12
     }
   ],
-  "win_pct": 56.1,
-  "games": 82
+  "win_pct": 56.6,
+  "games": 83
 }

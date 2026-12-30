@@ -29,7 +29,7 @@
       "team_name": "monke",
       "opponent": "George Duran",
       "opponent_slug": "george-duran",
-      "opponent_team": "NORTH KOREAN ALLY",
+      "opponent_team": "SLOB",
       "opponent_score": 124.48,
       "result": "L",
       "is_playoff": false
@@ -84,7 +84,7 @@
       "team_name": "monke",
       "opponent": "Jordan van Leesten",
       "opponent_slug": "jordan-van-leesten",
-      "opponent_team": "Maybe:",
+      "opponent_team": "Maybe: SUV Hong",
       "opponent_score": 160.82,
       "result": "L",
       "is_playoff": false
@@ -143,6 +143,39 @@
       "opponent_score": 91.3,
       "result": "W",
       "is_playoff": false
+    },
+    {
+      "week": 14,
+      "score": 91.56,
+      "team_name": "monke",
+      "opponent": "George Duran",
+      "opponent_slug": "george-duran",
+      "opponent_team": "SLOB",
+      "opponent_score": 98.5,
+      "result": "L",
+      "is_playoff": false
+    },
+    {
+      "week": 15,
+      "score": 94.5,
+      "team_name": "monke",
+      "opponent": "Ricky Cano",
+      "opponent_slug": "ricky-cano",
+      "opponent_team": "Its over for me \ud83c\udf74",
+      "opponent_score": 96.98,
+      "result": "L",
+      "is_playoff": true
+    },
+    {
+      "week": 16,
+      "score": 96.56,
+      "team_name": "monke",
+      "opponent": "Devon Malki",
+      "opponent_slug": "devon-malki",
+      "opponent_team": "Ringless mush",
+      "opponent_score": 105.9,
+      "result": "L",
+      "is_playoff": true
     }
   ]
 }

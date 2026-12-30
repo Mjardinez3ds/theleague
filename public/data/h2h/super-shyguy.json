@@ -20,6 +20,24 @@
       "pa": 660.32
     },
     {
+      "opponent": "George Duran",
+      "opponent_slug": "george-duran",
+      "wins": 4,
+      "losses": 1,
+      "ties": 0,
+      "pf": 622.44,
+      "pa": 579.54
+    },
+    {
+      "opponent": "Matthew Taylor",
+      "opponent_slug": "matthew-taylor",
+      "wins": 4,
+      "losses": 1,
+      "ties": 0,
+      "pf": 633.76,
+      "pa": 497.62
+    },
+    {
       "opponent": "derf punk",
       "opponent_slug": "derf-punk",
       "wins": 2,
@@ -47,15 +65,6 @@
       "pa": 447.68
     },
     {
-      "opponent": "George Duran",
-      "opponent_slug": "george-duran",
-      "wins": 3,
-      "losses": 1,
-      "ties": 0,
-      "pf": 481.54,
-      "pa": 445.5
-    },
-    {
       "opponent": "Chris Peralta",
       "opponent_slug": "chris-peralta",
       "wins": 1,
@@ -63,15 +72,6 @@
       "ties": 0,
       "pf": 463.42,
       "pa": 542.46
-    },
-    {
-      "opponent": "Matthew Taylor",
-      "opponent_slug": "matthew-taylor",
-      "wins": 4,
-      "losses": 0,
-      "ties": 0,
-      "pf": 526.66,
-      "pa": 368.78
     },
     {
       "opponent": "Junior Peralta",
@@ -101,6 +101,15 @@
       "pa": 197.58
     },
     {
+      "opponent": "Jordan van Leesten",
+      "opponent_slug": "jordan-van-leesten",
+      "wins": 1,
+      "losses": 1,
+      "ties": 0,
+      "pf": 308.42,
+      "pa": 307.7
+    },
+    {
       "opponent": "Denniell Grijalva",
       "opponent_slug": "denniell-grijalva",
       "wins": 0,
@@ -117,15 +126,6 @@
       "ties": 0,
       "pf": 129.9,
       "pa": 124.86
-    },
-    {
-      "opponent": "Jordan van Leesten",
-      "opponent_slug": "jordan-van-leesten",
-      "wins": 0,
-      "losses": 1,
-      "ties": 0,
-      "pf": 115.84,
-      "pa": 132.06
     }
   ]
 }

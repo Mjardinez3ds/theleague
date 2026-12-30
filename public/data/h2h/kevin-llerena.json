@@ -5,10 +5,10 @@
       "opponent": "Kevin Liang",
       "opponent_slug": "kevin-liang",
       "wins": 5,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "pf": 1216.06,
-      "pa": 1155.54
+      "pf": 1285.32,
+      "pa": 1254.36
     },
     {
       "opponent": "Marcus Jardinez",
@@ -29,6 +29,15 @@
       "pa": 1191.18
     },
     {
+      "opponent": "Junior Peralta",
+      "opponent_slug": "junior-peralta",
+      "wins": 3,
+      "losses": 6,
+      "ties": 0,
+      "pf": 899.68,
+      "pa": 1103.72
+    },
+    {
       "opponent": "Denniell Grijalva",
       "opponent_slug": "denniell-grijalva",
       "wins": 5,
@@ -36,15 +45,6 @@
       "ties": 0,
       "pf": 868.26,
       "pa": 845.06
-    },
-    {
-      "opponent": "Junior Peralta",
-      "opponent_slug": "junior-peralta",
-      "wins": 2,
-      "losses": 6,
-      "ties": 0,
-      "pf": 785.18,
-      "pa": 1010.64
     },
     {
       "opponent": "Chris Peralta",
@@ -77,10 +77,10 @@
       "opponent": "Ricky Cano",
       "opponent_slug": "ricky-cano",
       "wins": 2,
-      "losses": 3,
+      "losses": 4,
       "ties": 0,
-      "pf": 603.76,
-      "pa": 553.66
+      "pf": 696.06,
+      "pa": 663.74
     },
     {
       "opponent": "derf punk",

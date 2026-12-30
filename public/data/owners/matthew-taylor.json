@@ -1,11 +1,11 @@
 {
   "owner": "Matthew Taylor",
   "slug": "matthew-taylor",
-  "wins": 27,
+  "wins": 28,
   "losses": 27,
   "ties": 0,
-  "points_for": 6589.6,
-  "points_against": 6474.1,
+  "points_for": 6752.1,
+  "points_against": 6565.8,
   "titles": 0,
   "runners_up": 0,
   "thirds": 0,
@@ -47,15 +47,15 @@
     {
       "year": 2026,
       "team_name": "Big Nix Energy",
-      "wins": 11,
+      "wins": 12,
       "losses": 2,
       "ties": 0,
-      "points_for": 1729.7,
-      "points_against": 1434.0,
+      "points_for": 1892.3,
+      "points_against": 1525.6,
       "finish": null,
       "league_size": 12
     }
   ],
-  "win_pct": 50.0,
-  "games": 54
+  "win_pct": 50.9,
+  "games": 55
 }
