@@ -6411,6 +6411,19 @@
       "dropped": [
         "DeMario Douglas"
       ]
+    },
+    {
+      "week": 17,
+      "date": "2026-12-31",
+      "owner": "Super Shyguy",
+      "owner_slug": "super-shyguy",
+      "team_name": "Shyguy Snakes",
+      "type": "FREEAGENT",
+      "bid": 0,
+      "added": [
+        "Tyrone Tracy Jr."
+      ],
+      "dropped": []
     }
   ],
   "team_totals": [
